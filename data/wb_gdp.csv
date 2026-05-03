@@ -1,0 +1,721 @@
+Country,Region,Year,GDP_per_capita_USD
+India,South Asia,2000,428.48
+India,South Asia,2001,476.56
+India,South Asia,2002,503.38
+India,South Asia,2003,522.56
+India,South Asia,2004,594.61
+India,South Asia,2005,604.76
+India,South Asia,2006,616.11
+India,South Asia,2007,699.9
+India,South Asia,2008,677.55
+India,South Asia,2009,740.68
+India,South Asia,2010,794.76
+India,South Asia,2011,817.79
+India,South Asia,2012,949.98
+India,South Asia,2013,991.62
+India,South Asia,2014,989.09
+India,South Asia,2015,1114.63
+India,South Asia,2016,1178.53
+India,South Asia,2017,1248.39
+India,South Asia,2018,1252.11
+India,South Asia,2019,1314.86
+India,South Asia,2020,1372.88
+India,South Asia,2021,1561.24
+India,South Asia,2022,1618.01
+India,South Asia,2023,1705.51
+China,East Asia,2000,996.29
+China,East Asia,2001,1087.31
+China,East Asia,2002,1127.5
+China,East Asia,2003,1174.26
+China,East Asia,2004,1146.51
+China,East Asia,2005,1158.99
+China,East Asia,2006,1325.57
+China,East Asia,2007,1258.63
+China,East Asia,2008,1357.44
+China,East Asia,2009,1352.14
+China,East Asia,2010,1491.9
+China,East Asia,2011,1475.39
+China,East Asia,2012,1668.31
+China,East Asia,2013,1607.0
+China,East Asia,2014,1797.74
+China,East Asia,2015,1745.72
+China,East Asia,2016,1814.18
+China,East Asia,2017,1879.5
+China,East Asia,2018,1956.43
+China,East Asia,2019,2142.65
+China,East Asia,2020,1977.95
+China,East Asia,2021,2346.99
+China,East Asia,2022,2423.99
+China,East Asia,2023,2443.9
+Nigeria,Sub-Saharan Africa,2000,309.94
+Nigeria,Sub-Saharan Africa,2001,324.28
+Nigeria,Sub-Saharan Africa,2002,352.96
+Nigeria,Sub-Saharan Africa,2003,362.96
+Nigeria,Sub-Saharan Africa,2004,383.6
+Nigeria,Sub-Saharan Africa,2005,385.61
+Nigeria,Sub-Saharan Africa,2006,442.23
+Nigeria,Sub-Saharan Africa,2007,456.72
+Nigeria,Sub-Saharan Africa,2008,453.04
+Nigeria,Sub-Saharan Africa,2009,457.88
+Nigeria,Sub-Saharan Africa,2010,537.32
+Nigeria,Sub-Saharan Africa,2011,574.31
+Nigeria,Sub-Saharan Africa,2012,616.43
+Nigeria,Sub-Saharan Africa,2013,618.73
+Nigeria,Sub-Saharan Africa,2014,650.87
+Nigeria,Sub-Saharan Africa,2015,724.11
+Nigeria,Sub-Saharan Africa,2016,788.16
+Nigeria,Sub-Saharan Africa,2017,819.22
+Nigeria,Sub-Saharan Africa,2018,879.04
+Nigeria,Sub-Saharan Africa,2019,894.94
+Nigeria,Sub-Saharan Africa,2020,886.6
+Nigeria,Sub-Saharan Africa,2021,995.85
+Nigeria,Sub-Saharan Africa,2022,1049.45
+Nigeria,Sub-Saharan Africa,2023,1193.06
+Ethiopia,Sub-Saharan Africa,2000,83.43
+Ethiopia,Sub-Saharan Africa,2001,85.46
+Ethiopia,Sub-Saharan Africa,2002,91.17
+Ethiopia,Sub-Saharan Africa,2003,98.92
+Ethiopia,Sub-Saharan Africa,2004,99.14
+Ethiopia,Sub-Saharan Africa,2005,104.54
+Ethiopia,Sub-Saharan Africa,2006,117.97
+Ethiopia,Sub-Saharan Africa,2007,116.54
+Ethiopia,Sub-Saharan Africa,2008,127.17
+Ethiopia,Sub-Saharan Africa,2009,132.22
+Ethiopia,Sub-Saharan Africa,2010,148.78
+Ethiopia,Sub-Saharan Africa,2011,148.27
+Ethiopia,Sub-Saharan Africa,2012,166.62
+Ethiopia,Sub-Saharan Africa,2013,168.25
+Ethiopia,Sub-Saharan Africa,2014,179.57
+Ethiopia,Sub-Saharan Africa,2015,194.53
+Ethiopia,Sub-Saharan Africa,2016,212.52
+Ethiopia,Sub-Saharan Africa,2017,216.27
+Ethiopia,Sub-Saharan Africa,2018,230.77
+Ethiopia,Sub-Saharan Africa,2019,251.76
+Ethiopia,Sub-Saharan Africa,2020,237.17
+Ethiopia,Sub-Saharan Africa,2021,271.43
+Ethiopia,Sub-Saharan Africa,2022,299.18
+Ethiopia,Sub-Saharan Africa,2023,315.65
+Bangladesh,South Asia,2000,191.19
+Bangladesh,South Asia,2001,202.6
+Bangladesh,South Asia,2002,232.92
+Bangladesh,South Asia,2003,232.45
+Bangladesh,South Asia,2004,248.76
+Bangladesh,South Asia,2005,272.41
+Bangladesh,South Asia,2006,288.33
+Bangladesh,South Asia,2007,306.87
+Bangladesh,South Asia,2008,290.34
+Bangladesh,South Asia,2009,324.21
+Bangladesh,South Asia,2010,357.47
+Bangladesh,South Asia,2011,391.25
+Bangladesh,South Asia,2012,388.51
+Bangladesh,South Asia,2013,435.26
+Bangladesh,South Asia,2014,464.09
+Bangladesh,South Asia,2015,502.67
+Bangladesh,South Asia,2016,513.82
+Bangladesh,South Asia,2017,525.55
+Bangladesh,South Asia,2018,590.67
+Bangladesh,South Asia,2019,623.06
+Bangladesh,South Asia,2020,581.1
+Bangladesh,South Asia,2021,697.41
+Bangladesh,South Asia,2022,734.43
+Bangladesh,South Asia,2023,744.11
+Pakistan,South Asia,2000,353.14
+Pakistan,South Asia,2001,371.97
+Pakistan,South Asia,2002,384.05
+Pakistan,South Asia,2003,415.36
+Pakistan,South Asia,2004,428.34
+Pakistan,South Asia,2005,452.4
+Pakistan,South Asia,2006,518.3
+Pakistan,South Asia,2007,530.16
+Pakistan,South Asia,2008,546.44
+Pakistan,South Asia,2009,552.68
+Pakistan,South Asia,2010,616.68
+Pakistan,South Asia,2011,664.42
+Pakistan,South Asia,2012,729.32
+Pakistan,South Asia,2013,780.05
+Pakistan,South Asia,2014,755.53
+Pakistan,South Asia,2015,836.06
+Pakistan,South Asia,2016,922.52
+Pakistan,South Asia,2017,946.95
+Pakistan,South Asia,2018,994.09
+Pakistan,South Asia,2019,1022.03
+Pakistan,South Asia,2020,1060.33
+Pakistan,South Asia,2021,1218.36
+Pakistan,South Asia,2022,1283.77
+Pakistan,South Asia,2023,1328.75
+Democratic Republic of Congo,Sub-Saharan Africa,2000,61.6
+Democratic Republic of Congo,Sub-Saharan Africa,2001,64.2
+Democratic Republic of Congo,Sub-Saharan Africa,2002,65.9
+Democratic Republic of Congo,Sub-Saharan Africa,2003,68.88
+Democratic Republic of Congo,Sub-Saharan Africa,2004,77.01
+Democratic Republic of Congo,Sub-Saharan Africa,2005,77.69
+Democratic Republic of Congo,Sub-Saharan Africa,2006,82.66
+Democratic Republic of Congo,Sub-Saharan Africa,2007,88.22
+Democratic Republic of Congo,Sub-Saharan Africa,2008,94.92
+Democratic Republic of Congo,Sub-Saharan Africa,2009,98.03
+Democratic Republic of Congo,Sub-Saharan Africa,2010,112.04
+Democratic Republic of Congo,Sub-Saharan Africa,2011,110.99
+Democratic Republic of Congo,Sub-Saharan Africa,2012,122.13
+Democratic Republic of Congo,Sub-Saharan Africa,2013,130.19
+Democratic Republic of Congo,Sub-Saharan Africa,2014,141.77
+Democratic Republic of Congo,Sub-Saharan Africa,2015,143.32
+Democratic Republic of Congo,Sub-Saharan Africa,2016,154.6
+Democratic Republic of Congo,Sub-Saharan Africa,2017,167.67
+Democratic Republic of Congo,Sub-Saharan Africa,2018,165.12
+Democratic Republic of Congo,Sub-Saharan Africa,2019,188.99
+Democratic Republic of Congo,Sub-Saharan Africa,2020,179.67
+Democratic Republic of Congo,Sub-Saharan Africa,2021,202.53
+Democratic Republic of Congo,Sub-Saharan Africa,2022,216.31
+Democratic Republic of Congo,Sub-Saharan Africa,2023,234.17
+Indonesia,East Asia,2000,676.03
+Indonesia,East Asia,2001,741.49
+Indonesia,East Asia,2002,726.48
+Indonesia,East Asia,2003,778.19
+Indonesia,East Asia,2004,828.61
+Indonesia,East Asia,2005,821.04
+Indonesia,East Asia,2006,900.58
+Indonesia,East Asia,2007,963.0
+Indonesia,East Asia,2008,951.66
+Indonesia,East Asia,2009,954.63
+Indonesia,East Asia,2010,1038.12
+Indonesia,East Asia,2011,1070.66
+Indonesia,East Asia,2012,1115.79
+Indonesia,East Asia,2013,1173.43
+Indonesia,East Asia,2014,1204.27
+Indonesia,East Asia,2015,1251.38
+Indonesia,East Asia,2016,1283.33
+Indonesia,East Asia,2017,1387.77
+Indonesia,East Asia,2018,1470.98
+Indonesia,East Asia,2019,1406.03
+Indonesia,East Asia,2020,1524.68
+Indonesia,East Asia,2021,1630.93
+Indonesia,East Asia,2022,1577.57
+Indonesia,East Asia,2023,1656.27
+United States,North America,2000,36516.86
+United States,North America,2001,37022.32
+United States,North America,2002,36192.55
+United States,North America,2003,38730.58
+United States,North America,2004,42518.1
+United States,North America,2005,44097.65
+United States,North America,2006,42916.29
+United States,North America,2007,45704.22
+United States,North America,2008,46654.22
+United States,North America,2009,48207.73
+United States,North America,2010,49734.44
+United States,North America,2011,54394.64
+United States,North America,2012,53376.06
+United States,North America,2013,57470.06
+United States,North America,2014,60716.02
+United States,North America,2015,60152.3
+United States,North America,2016,67811.04
+United States,North America,2017,67585.39
+United States,North America,2018,70234.16
+United States,North America,2019,70862.38
+United States,North America,2020,72672.74
+United States,North America,2021,76461.03
+United States,North America,2022,80057.47
+United States,North America,2023,89154.12
+Brazil,Latin America,2000,4582.16
+Brazil,Latin America,2001,4725.02
+Brazil,Latin America,2002,4870.79
+Brazil,Latin America,2003,5048.14
+Brazil,Latin America,2004,5501.97
+Brazil,Latin America,2005,5743.84
+Brazil,Latin America,2006,5628.52
+Brazil,Latin America,2007,5633.71
+Brazil,Latin America,2008,6090.58
+Brazil,Latin America,2009,5975.28
+Brazil,Latin America,2010,6943.36
+Brazil,Latin America,2011,6950.48
+Brazil,Latin America,2012,7539.29
+Brazil,Latin America,2013,7502.27
+Brazil,Latin America,2014,7738.64
+Brazil,Latin America,2015,8446.47
+Brazil,Latin America,2016,8613.54
+Brazil,Latin America,2017,9065.37
+Brazil,Latin America,2018,8729.35
+Brazil,Latin America,2019,9588.24
+Brazil,Latin America,2020,9524.28
+Brazil,Latin America,2021,9878.22
+Brazil,Latin America,2022,10451.4
+Brazil,Latin America,2023,11525.25
+Sudan,Sub-Saharan Africa,2000,116.75
+Sudan,Sub-Saharan Africa,2001,130.75
+Sudan,Sub-Saharan Africa,2002,128.43
+Sudan,Sub-Saharan Africa,2003,138.37
+Sudan,Sub-Saharan Africa,2004,144.7
+Sudan,Sub-Saharan Africa,2005,159.09
+Sudan,Sub-Saharan Africa,2006,165.17
+Sudan,Sub-Saharan Africa,2007,176.11
+Sudan,Sub-Saharan Africa,2008,181.81
+Sudan,Sub-Saharan Africa,2009,192.95
+Sudan,Sub-Saharan Africa,2010,208.73
+Sudan,Sub-Saharan Africa,2011,235.79
+Sudan,Sub-Saharan Africa,2012,237.49
+Sudan,Sub-Saharan Africa,2013,252.85
+Sudan,Sub-Saharan Africa,2014,282.06
+Sudan,Sub-Saharan Africa,2015,285.59
+Sudan,Sub-Saharan Africa,2016,296.18
+Sudan,Sub-Saharan Africa,2017,309.75
+Sudan,Sub-Saharan Africa,2018,348.21
+Sudan,Sub-Saharan Africa,2019,351.88
+Sudan,Sub-Saharan Africa,2020,376.46
+Sudan,Sub-Saharan Africa,2021,424.0
+Sudan,Sub-Saharan Africa,2022,432.8
+Sudan,Sub-Saharan Africa,2023,462.22
+Somalia,Sub-Saharan Africa,2000,47.87
+Somalia,Sub-Saharan Africa,2001,53.84
+Somalia,Sub-Saharan Africa,2002,58.5
+Somalia,Sub-Saharan Africa,2003,56.58
+Somalia,Sub-Saharan Africa,2004,61.33
+Somalia,Sub-Saharan Africa,2005,65.77
+Somalia,Sub-Saharan Africa,2006,73.18
+Somalia,Sub-Saharan Africa,2007,72.23
+Somalia,Sub-Saharan Africa,2008,75.27
+Somalia,Sub-Saharan Africa,2009,77.73
+Somalia,Sub-Saharan Africa,2010,93.24
+Somalia,Sub-Saharan Africa,2011,92.16
+Somalia,Sub-Saharan Africa,2012,98.71
+Somalia,Sub-Saharan Africa,2013,107.21
+Somalia,Sub-Saharan Africa,2014,108.31
+Somalia,Sub-Saharan Africa,2015,118.96
+Somalia,Sub-Saharan Africa,2016,124.65
+Somalia,Sub-Saharan Africa,2017,139.61
+Somalia,Sub-Saharan Africa,2018,146.93
+Somalia,Sub-Saharan Africa,2019,157.73
+Somalia,Sub-Saharan Africa,2020,148.96
+Somalia,Sub-Saharan Africa,2021,175.33
+Somalia,Sub-Saharan Africa,2022,185.97
+Somalia,Sub-Saharan Africa,2023,183.65
+Yemen,Middle East & North Africa,2000,150.0
+Yemen,Middle East & North Africa,2001,166.52
+Yemen,Middle East & North Africa,2002,174.12
+Yemen,Middle East & North Africa,2003,181.46
+Yemen,Middle East & North Africa,2004,189.63
+Yemen,Middle East & North Africa,2005,204.94
+Yemen,Middle East & North Africa,2006,219.18
+Yemen,Middle East & North Africa,2007,225.41
+Yemen,Middle East & North Africa,2008,232.61
+Yemen,Middle East & North Africa,2009,232.44
+Yemen,Middle East & North Africa,2010,265.78
+Yemen,Middle East & North Africa,2011,272.11
+Yemen,Middle East & North Africa,2012,309.87
+Yemen,Middle East & North Africa,2013,310.71
+Yemen,Middle East & North Africa,2014,327.78
+Yemen,Middle East & North Africa,2015,357.25
+Yemen,Middle East & North Africa,2016,382.38
+Yemen,Middle East & North Africa,2017,390.42
+Yemen,Middle East & North Africa,2018,422.28
+Yemen,Middle East & North Africa,2019,457.46
+Yemen,Middle East & North Africa,2020,438.34
+Yemen,Middle East & North Africa,2021,500.62
+Yemen,Middle East & North Africa,2022,527.63
+Yemen,Middle East & North Africa,2023,585.61
+Afghanistan,South Asia,2000,77.33
+Afghanistan,South Asia,2001,84.75
+Afghanistan,South Asia,2002,88.33
+Afghanistan,South Asia,2003,97.4
+Afghanistan,South Asia,2004,105.67
+Afghanistan,South Asia,2005,110.97
+Afghanistan,South Asia,2006,113.67
+Afghanistan,South Asia,2007,124.57
+Afghanistan,South Asia,2008,123.67
+Afghanistan,South Asia,2009,124.44
+Afghanistan,South Asia,2010,146.01
+Afghanistan,South Asia,2011,153.15
+Afghanistan,South Asia,2012,156.21
+Afghanistan,South Asia,2013,178.7
+Afghanistan,South Asia,2014,186.58
+Afghanistan,South Asia,2015,196.88
+Afghanistan,South Asia,2016,212.93
+Afghanistan,South Asia,2017,225.94
+Afghanistan,South Asia,2018,227.81
+Afghanistan,South Asia,2019,242.19
+Afghanistan,South Asia,2020,252.25
+Afghanistan,South Asia,2021,275.59
+Afghanistan,South Asia,2022,276.14
+Afghanistan,South Asia,2023,311.42
+Haiti,Latin America,2000,119.68
+Haiti,Latin America,2001,121.59
+Haiti,Latin America,2002,140.41
+Haiti,Latin America,2003,139.11
+Haiti,Latin America,2004,158.35
+Haiti,Latin America,2005,160.62
+Haiti,Latin America,2006,172.69
+Haiti,Latin America,2007,176.16
+Haiti,Latin America,2008,190.53
+Haiti,Latin America,2009,183.87
+Haiti,Latin America,2010,222.68
+Haiti,Latin America,2011,217.93
+Haiti,Latin America,2012,251.3
+Haiti,Latin America,2013,266.41
+Haiti,Latin America,2014,267.72
+Haiti,Latin America,2015,290.46
+Haiti,Latin America,2016,315.64
+Haiti,Latin America,2017,317.21
+Haiti,Latin America,2018,329.84
+Haiti,Latin America,2019,378.18
+Haiti,Latin America,2020,350.05
+Haiti,Latin America,2021,392.93
+Haiti,Latin America,2022,418.47
+Haiti,Latin America,2023,463.78
+Zimbabwe,Sub-Saharan Africa,2000,98.19
+Zimbabwe,Sub-Saharan Africa,2001,106.61
+Zimbabwe,Sub-Saharan Africa,2002,115.5
+Zimbabwe,Sub-Saharan Africa,2003,120.34
+Zimbabwe,Sub-Saharan Africa,2004,131.43
+Zimbabwe,Sub-Saharan Africa,2005,128.48
+Zimbabwe,Sub-Saharan Africa,2006,147.88
+Zimbabwe,Sub-Saharan Africa,2007,150.15
+Zimbabwe,Sub-Saharan Africa,2008,144.71
+Zimbabwe,Sub-Saharan Africa,2009,166.74
+Zimbabwe,Sub-Saharan Africa,2010,172.17
+Zimbabwe,Sub-Saharan Africa,2011,193.08
+Zimbabwe,Sub-Saharan Africa,2012,196.86
+Zimbabwe,Sub-Saharan Africa,2013,204.87
+Zimbabwe,Sub-Saharan Africa,2014,233.85
+Zimbabwe,Sub-Saharan Africa,2015,237.91
+Zimbabwe,Sub-Saharan Africa,2016,257.08
+Zimbabwe,Sub-Saharan Africa,2017,274.82
+Zimbabwe,Sub-Saharan Africa,2018,286.93
+Zimbabwe,Sub-Saharan Africa,2019,311.01
+Zimbabwe,Sub-Saharan Africa,2020,304.68
+Zimbabwe,Sub-Saharan Africa,2021,337.1
+Zimbabwe,Sub-Saharan Africa,2022,369.43
+Zimbabwe,Sub-Saharan Africa,2023,370.88
+Kenya,Sub-Saharan Africa,2000,365.48
+Kenya,Sub-Saharan Africa,2001,363.57
+Kenya,Sub-Saharan Africa,2002,375.12
+Kenya,Sub-Saharan Africa,2003,418.63
+Kenya,Sub-Saharan Africa,2004,433.1
+Kenya,Sub-Saharan Africa,2005,452.38
+Kenya,Sub-Saharan Africa,2006,510.53
+Kenya,Sub-Saharan Africa,2007,531.02
+Kenya,Sub-Saharan Africa,2008,534.86
+Kenya,Sub-Saharan Africa,2009,562.65
+Kenya,Sub-Saharan Africa,2010,635.89
+Kenya,Sub-Saharan Africa,2011,692.46
+Kenya,Sub-Saharan Africa,2012,692.31
+Kenya,Sub-Saharan Africa,2013,756.64
+Kenya,Sub-Saharan Africa,2014,813.73
+Kenya,Sub-Saharan Africa,2015,813.9
+Kenya,Sub-Saharan Africa,2016,909.95
+Kenya,Sub-Saharan Africa,2017,931.32
+Kenya,Sub-Saharan Africa,2018,1033.12
+Kenya,Sub-Saharan Africa,2019,1037.26
+Kenya,Sub-Saharan Africa,2020,1086.95
+Kenya,Sub-Saharan Africa,2021,1191.11
+Kenya,Sub-Saharan Africa,2022,1292.71
+Kenya,Sub-Saharan Africa,2023,1378.69
+Tanzania,Sub-Saharan Africa,2000,240.54
+Tanzania,Sub-Saharan Africa,2001,258.71
+Tanzania,Sub-Saharan Africa,2002,274.08
+Tanzania,Sub-Saharan Africa,2003,284.21
+Tanzania,Sub-Saharan Africa,2004,330.08
+Tanzania,Sub-Saharan Africa,2005,336.49
+Tanzania,Sub-Saharan Africa,2006,344.72
+Tanzania,Sub-Saharan Africa,2007,378.36
+Tanzania,Sub-Saharan Africa,2008,390.99
+Tanzania,Sub-Saharan Africa,2009,387.59
+Tanzania,Sub-Saharan Africa,2010,454.36
+Tanzania,Sub-Saharan Africa,2011,457.94
+Tanzania,Sub-Saharan Africa,2012,520.67
+Tanzania,Sub-Saharan Africa,2013,519.35
+Tanzania,Sub-Saharan Africa,2014,571.17
+Tanzania,Sub-Saharan Africa,2015,570.24
+Tanzania,Sub-Saharan Africa,2016,603.41
+Tanzania,Sub-Saharan Africa,2017,685.42
+Tanzania,Sub-Saharan Africa,2018,681.93
+Tanzania,Sub-Saharan Africa,2019,734.61
+Tanzania,Sub-Saharan Africa,2020,795.15
+Tanzania,Sub-Saharan Africa,2021,862.28
+Tanzania,Sub-Saharan Africa,2022,879.43
+Tanzania,Sub-Saharan Africa,2023,971.31
+Uganda,Sub-Saharan Africa,2000,209.87
+Uganda,Sub-Saharan Africa,2001,210.64
+Uganda,Sub-Saharan Africa,2002,224.94
+Uganda,Sub-Saharan Africa,2003,239.02
+Uganda,Sub-Saharan Africa,2004,243.93
+Uganda,Sub-Saharan Africa,2005,268.55
+Uganda,Sub-Saharan Africa,2006,287.39
+Uganda,Sub-Saharan Africa,2007,300.42
+Uganda,Sub-Saharan Africa,2008,301.65
+Uganda,Sub-Saharan Africa,2009,312.01
+Uganda,Sub-Saharan Africa,2010,361.07
+Uganda,Sub-Saharan Africa,2011,381.49
+Uganda,Sub-Saharan Africa,2012,419.72
+Uganda,Sub-Saharan Africa,2013,420.92
+Uganda,Sub-Saharan Africa,2014,461.27
+Uganda,Sub-Saharan Africa,2015,492.89
+Uganda,Sub-Saharan Africa,2016,522.9
+Uganda,Sub-Saharan Africa,2017,542.08
+Uganda,Sub-Saharan Africa,2018,577.98
+Uganda,Sub-Saharan Africa,2019,623.36
+Uganda,Sub-Saharan Africa,2020,580.65
+Uganda,Sub-Saharan Africa,2021,660.53
+Uganda,Sub-Saharan Africa,2022,722.51
+Uganda,Sub-Saharan Africa,2023,781.52
+Mozambique,Sub-Saharan Africa,2000,125.84
+Mozambique,Sub-Saharan Africa,2001,142.89
+Mozambique,Sub-Saharan Africa,2002,146.26
+Mozambique,Sub-Saharan Africa,2003,152.95
+Mozambique,Sub-Saharan Africa,2004,158.41
+Mozambique,Sub-Saharan Africa,2005,175.01
+Mozambique,Sub-Saharan Africa,2006,189.72
+Mozambique,Sub-Saharan Africa,2007,191.82
+Mozambique,Sub-Saharan Africa,2008,196.77
+Mozambique,Sub-Saharan Africa,2009,201.91
+Mozambique,Sub-Saharan Africa,2010,227.22
+Mozambique,Sub-Saharan Africa,2011,251.5
+Mozambique,Sub-Saharan Africa,2012,273.79
+Mozambique,Sub-Saharan Africa,2013,280.4
+Mozambique,Sub-Saharan Africa,2014,297.78
+Mozambique,Sub-Saharan Africa,2015,323.42
+Mozambique,Sub-Saharan Africa,2016,319.73
+Mozambique,Sub-Saharan Africa,2017,361.04
+Mozambique,Sub-Saharan Africa,2018,384.37
+Mozambique,Sub-Saharan Africa,2019,400.94
+Mozambique,Sub-Saharan Africa,2020,377.68
+Mozambique,Sub-Saharan Africa,2021,460.77
+Mozambique,Sub-Saharan Africa,2022,472.82
+Mozambique,Sub-Saharan Africa,2023,482.75
+Madagascar,Sub-Saharan Africa,2000,109.85
+Madagascar,Sub-Saharan Africa,2001,117.4
+Madagascar,Sub-Saharan Africa,2002,118.41
+Madagascar,Sub-Saharan Africa,2003,132.23
+Madagascar,Sub-Saharan Africa,2004,140.54
+Madagascar,Sub-Saharan Africa,2005,151.56
+Madagascar,Sub-Saharan Africa,2006,162.63
+Madagascar,Sub-Saharan Africa,2007,164.77
+Madagascar,Sub-Saharan Africa,2008,162.88
+Madagascar,Sub-Saharan Africa,2009,179.72
+Madagascar,Sub-Saharan Africa,2010,190.08
+Madagascar,Sub-Saharan Africa,2011,200.43
+Madagascar,Sub-Saharan Africa,2012,227.6
+Madagascar,Sub-Saharan Africa,2013,243.12
+Madagascar,Sub-Saharan Africa,2014,256.5
+Madagascar,Sub-Saharan Africa,2015,273.88
+Madagascar,Sub-Saharan Africa,2016,273.21
+Madagascar,Sub-Saharan Africa,2017,299.99
+Madagascar,Sub-Saharan Africa,2018,317.49
+Madagascar,Sub-Saharan Africa,2019,317.65
+Madagascar,Sub-Saharan Africa,2020,319.24
+Madagascar,Sub-Saharan Africa,2021,388.0
+Madagascar,Sub-Saharan Africa,2022,377.27
+Madagascar,Sub-Saharan Africa,2023,429.83
+Chad,Sub-Saharan Africa,2000,89.37
+Chad,Sub-Saharan Africa,2001,91.01
+Chad,Sub-Saharan Africa,2002,104.67
+Chad,Sub-Saharan Africa,2003,106.01
+Chad,Sub-Saharan Africa,2004,116.3
+Chad,Sub-Saharan Africa,2005,120.45
+Chad,Sub-Saharan Africa,2006,132.38
+Chad,Sub-Saharan Africa,2007,135.36
+Chad,Sub-Saharan Africa,2008,139.75
+Chad,Sub-Saharan Africa,2009,145.9
+Chad,Sub-Saharan Africa,2010,165.71
+Chad,Sub-Saharan Africa,2011,164.17
+Chad,Sub-Saharan Africa,2012,178.46
+Chad,Sub-Saharan Africa,2013,189.41
+Chad,Sub-Saharan Africa,2014,195.58
+Chad,Sub-Saharan Africa,2015,224.23
+Chad,Sub-Saharan Africa,2016,223.28
+Chad,Sub-Saharan Africa,2017,249.09
+Chad,Sub-Saharan Africa,2018,256.54
+Chad,Sub-Saharan Africa,2019,282.86
+Chad,Sub-Saharan Africa,2020,280.51
+Chad,Sub-Saharan Africa,2021,313.84
+Chad,Sub-Saharan Africa,2022,323.89
+Chad,Sub-Saharan Africa,2023,339.97
+Niger,Sub-Saharan Africa,2000,79.75
+Niger,Sub-Saharan Africa,2001,84.71
+Niger,Sub-Saharan Africa,2002,85.92
+Niger,Sub-Saharan Africa,2003,91.53
+Niger,Sub-Saharan Africa,2004,98.87
+Niger,Sub-Saharan Africa,2005,106.13
+Niger,Sub-Saharan Africa,2006,108.57
+Niger,Sub-Saharan Africa,2007,120.05
+Niger,Sub-Saharan Africa,2008,122.11
+Niger,Sub-Saharan Africa,2009,134.32
+Niger,Sub-Saharan Africa,2010,137.6
+Niger,Sub-Saharan Africa,2011,156.57
+Niger,Sub-Saharan Africa,2012,164.7
+Niger,Sub-Saharan Africa,2013,174.83
+Niger,Sub-Saharan Africa,2014,187.12
+Niger,Sub-Saharan Africa,2015,200.65
+Niger,Sub-Saharan Africa,2016,206.09
+Niger,Sub-Saharan Africa,2017,223.7
+Niger,Sub-Saharan Africa,2018,219.79
+Niger,Sub-Saharan Africa,2019,235.71
+Niger,Sub-Saharan Africa,2020,240.76
+Niger,Sub-Saharan Africa,2021,260.47
+Niger,Sub-Saharan Africa,2022,280.22
+Niger,Sub-Saharan Africa,2023,320.24
+Mali,Sub-Saharan Africa,2000,102.41
+Mali,Sub-Saharan Africa,2001,108.32
+Mali,Sub-Saharan Africa,2002,112.75
+Mali,Sub-Saharan Africa,2003,115.84
+Mali,Sub-Saharan Africa,2004,121.48
+Mali,Sub-Saharan Africa,2005,134.14
+Mali,Sub-Saharan Africa,2006,144.11
+Mali,Sub-Saharan Africa,2007,151.31
+Mali,Sub-Saharan Africa,2008,150.82
+Mali,Sub-Saharan Africa,2009,152.87
+Mali,Sub-Saharan Africa,2010,180.84
+Mali,Sub-Saharan Africa,2011,190.23
+Mali,Sub-Saharan Africa,2012,196.85
+Mali,Sub-Saharan Africa,2013,219.61
+Mali,Sub-Saharan Africa,2014,230.44
+Mali,Sub-Saharan Africa,2015,250.98
+Mali,Sub-Saharan Africa,2016,254.06
+Mali,Sub-Saharan Africa,2017,257.64
+Mali,Sub-Saharan Africa,2018,297.66
+Mali,Sub-Saharan Africa,2019,301.29
+Mali,Sub-Saharan Africa,2020,319.73
+Mali,Sub-Saharan Africa,2021,340.05
+Mali,Sub-Saharan Africa,2022,357.44
+Mali,Sub-Saharan Africa,2023,365.79
+Burkina Faso,Sub-Saharan Africa,2000,101.05
+Burkina Faso,Sub-Saharan Africa,2001,106.99
+Burkina Faso,Sub-Saharan Africa,2002,119.63
+Burkina Faso,Sub-Saharan Africa,2003,125.45
+Burkina Faso,Sub-Saharan Africa,2004,139.0
+Burkina Faso,Sub-Saharan Africa,2005,139.59
+Burkina Faso,Sub-Saharan Africa,2006,143.87
+Burkina Faso,Sub-Saharan Africa,2007,154.45
+Burkina Faso,Sub-Saharan Africa,2008,163.78
+Burkina Faso,Sub-Saharan Africa,2009,173.98
+Burkina Faso,Sub-Saharan Africa,2010,180.85
+Burkina Faso,Sub-Saharan Africa,2011,209.0
+Burkina Faso,Sub-Saharan Africa,2012,208.16
+Burkina Faso,Sub-Saharan Africa,2013,220.78
+Burkina Faso,Sub-Saharan Africa,2014,232.29
+Burkina Faso,Sub-Saharan Africa,2015,258.37
+Burkina Faso,Sub-Saharan Africa,2016,278.42
+Burkina Faso,Sub-Saharan Africa,2017,288.77
+Burkina Faso,Sub-Saharan Africa,2018,287.54
+Burkina Faso,Sub-Saharan Africa,2019,326.36
+Burkina Faso,Sub-Saharan Africa,2020,328.81
+Burkina Faso,Sub-Saharan Africa,2021,362.31
+Burkina Faso,Sub-Saharan Africa,2022,366.7
+Burkina Faso,Sub-Saharan Africa,2023,401.07
+Cambodia,East Asia,2000,333.65
+Cambodia,East Asia,2001,361.92
+Cambodia,East Asia,2002,400.02
+Cambodia,East Asia,2003,411.13
+Cambodia,East Asia,2004,426.86
+Cambodia,East Asia,2005,449.98
+Cambodia,East Asia,2006,509.61
+Cambodia,East Asia,2007,514.82
+Cambodia,East Asia,2008,554.52
+Cambodia,East Asia,2009,575.17
+Cambodia,East Asia,2010,617.59
+Cambodia,East Asia,2011,653.97
+Cambodia,East Asia,2012,679.01
+Cambodia,East Asia,2013,762.65
+Cambodia,East Asia,2014,790.86
+Cambodia,East Asia,2015,865.89
+Cambodia,East Asia,2016,869.2
+Cambodia,East Asia,2017,927.37
+Cambodia,East Asia,2018,996.89
+Cambodia,East Asia,2019,1080.84
+Cambodia,East Asia,2020,1104.88
+Cambodia,East Asia,2021,1243.88
+Cambodia,East Asia,2022,1204.26
+Cambodia,East Asia,2023,1383.1
+Myanmar,East Asia,2000,288.78
+Myanmar,East Asia,2001,333.34
+Myanmar,East Asia,2002,321.71
+Myanmar,East Asia,2003,350.59
+Myanmar,East Asia,2004,397.64
+Myanmar,East Asia,2005,391.36
+Myanmar,East Asia,2006,440.68
+Myanmar,East Asia,2007,466.17
+Myanmar,East Asia,2008,443.55
+Myanmar,East Asia,2009,481.71
+Myanmar,East Asia,2010,514.52
+Myanmar,East Asia,2011,548.77
+Myanmar,East Asia,2012,595.17
+Myanmar,East Asia,2013,665.85
+Myanmar,East Asia,2014,689.26
+Myanmar,East Asia,2015,726.47
+Myanmar,East Asia,2016,796.55
+Myanmar,East Asia,2017,830.35
+Myanmar,East Asia,2018,898.64
+Myanmar,East Asia,2019,904.03
+Myanmar,East Asia,2020,885.99
+Myanmar,East Asia,2021,1012.2
+Myanmar,East Asia,2022,1072.93
+Myanmar,East Asia,2023,1177.62
+Nepal,South Asia,2000,175.8
+Nepal,South Asia,2001,191.35
+Nepal,South Asia,2002,200.35
+Nepal,South Asia,2003,213.4
+Nepal,South Asia,2004,218.15
+Nepal,South Asia,2005,242.43
+Nepal,South Asia,2006,258.75
+Nepal,South Asia,2007,258.44
+Nepal,South Asia,2008,262.46
+Nepal,South Asia,2009,276.49
+Nepal,South Asia,2010,312.78
+Nepal,South Asia,2011,327.01
+Nepal,South Asia,2012,359.06
+Nepal,South Asia,2013,374.64
+Nepal,South Asia,2014,416.7
+Nepal,South Asia,2015,449.89
+Nepal,South Asia,2016,458.53
+Nepal,South Asia,2017,477.81
+Nepal,South Asia,2018,516.79
+Nepal,South Asia,2019,525.32
+Nepal,South Asia,2020,565.18
+Nepal,South Asia,2021,614.71
+Nepal,South Asia,2022,617.88
+Nepal,South Asia,2023,687.38
+Bolivia,Latin America,2000,708.59
+Bolivia,Latin America,2001,702.36
+Bolivia,Latin America,2002,748.33
+Bolivia,Latin America,2003,769.79
+Bolivia,Latin America,2004,817.77
+Bolivia,Latin America,2005,849.33
+Bolivia,Latin America,2006,919.36
+Bolivia,Latin America,2007,956.59
+Bolivia,Latin America,2008,889.4
+Bolivia,Latin America,2009,969.5
+Bolivia,Latin America,2010,998.17
+Bolivia,Latin America,2011,1063.49
+Bolivia,Latin America,2012,1106.07
+Bolivia,Latin America,2013,1205.84
+Bolivia,Latin America,2014,1160.45
+Bolivia,Latin America,2015,1262.66
+Bolivia,Latin America,2016,1302.45
+Bolivia,Latin America,2017,1376.66
+Bolivia,Latin America,2018,1470.54
+Bolivia,Latin America,2019,1411.56
+Bolivia,Latin America,2020,1527.12
+Bolivia,Latin America,2021,1620.69
+Bolivia,Latin America,2022,1702.71
+Bolivia,Latin America,2023,1707.69
+Guatemala,Latin America,2000,835.39
+Guatemala,Latin America,2001,818.02
+Guatemala,Latin America,2002,888.96
+Guatemala,Latin America,2003,928.84
+Guatemala,Latin America,2004,953.13
+Guatemala,Latin America,2005,998.51
+Guatemala,Latin America,2006,976.37
+Guatemala,Latin America,2007,1012.03
+Guatemala,Latin America,2008,1046.31
+Guatemala,Latin America,2009,1064.49
+Guatemala,Latin America,2010,1226.83
+Guatemala,Latin America,2011,1197.64
+Guatemala,Latin America,2012,1302.17
+Guatemala,Latin America,2013,1297.95
+Guatemala,Latin America,2014,1339.49
+Guatemala,Latin America,2015,1396.6
+Guatemala,Latin America,2016,1466.73
+Guatemala,Latin America,2017,1608.61
+Guatemala,Latin America,2018,1701.24
+Guatemala,Latin America,2019,1688.81
+Guatemala,Latin America,2020,1602.38
+Guatemala,Latin America,2021,1876.88
+Guatemala,Latin America,2022,1823.86
+Guatemala,Latin America,2023,1921.76

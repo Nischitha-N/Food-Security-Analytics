@@ -1,0 +1,721 @@
+Country,Region,Year,Stunting_pct,Wasting_pct,Anemia_prevalence_pct,Vitamin_A_deficiency_pct,Access_to_safe_water_pct
+India,South Asia,2000,17.87,6.96,17.95,11.14,90.58
+India,South Asia,2001,16.47,5.8,18.56,12.21,93.41
+India,South Asia,2002,17.31,7.15,16.8,12.29,93.2
+India,South Asia,2003,19.0,5.75,18.96,13.24,92.03
+India,South Asia,2004,13.29,5.4,15.32,10.81,94.47
+India,South Asia,2005,14.94,5.24,17.78,9.28,93.98
+India,South Asia,2006,15.85,5.05,17.51,12.15,96.88
+India,South Asia,2007,14.16,3.76,19.48,7.64,94.24
+India,South Asia,2008,11.19,4.01,20.22,9.98,93.12
+India,South Asia,2009,12.69,5.29,18.38,11.3,93.62
+India,South Asia,2010,9.61,5.0,17.28,9.63,93.74
+India,South Asia,2011,11.57,4.53,16.48,10.19,96.77
+India,South Asia,2012,9.92,2.68,14.35,12.56,93.43
+India,South Asia,2013,13.17,3.8,17.51,10.29,97.97
+India,South Asia,2014,7.06,2.72,19.26,9.82,96.81
+India,South Asia,2015,12.71,2.63,19.33,10.56,98.28
+India,South Asia,2016,7.1,2.63,19.79,12.9,99.0
+India,South Asia,2017,7.23,2.19,14.03,9.1,99.0
+India,South Asia,2018,9.03,1.16,16.52,8.71,99.0
+India,South Asia,2019,8.12,0.5,18.43,11.76,99.0
+India,South Asia,2020,5.39,1.96,13.26,11.48,99.0
+India,South Asia,2021,6.23,0.5,17.02,9.56,99.0
+India,South Asia,2022,7.63,0.87,13.03,9.68,99.0
+India,South Asia,2023,3.75,1.16,19.39,8.43,99.0
+China,East Asia,2000,4.08,2.15,11.16,6.4,96.49
+China,East Asia,2001,5.58,1.84,11.66,7.1,95.06
+China,East Asia,2002,4.67,0.5,15.48,4.5,96.83
+China,East Asia,2003,5.98,2.34,14.77,6.64,98.43
+China,East Asia,2004,2.72,0.5,14.8,5.28,93.44
+China,East Asia,2005,4.81,0.64,10.61,3.65,98.35
+China,East Asia,2006,7.85,0.5,11.64,2.49,98.92
+China,East Asia,2007,2.96,0.5,12.3,4.55,96.7
+China,East Asia,2008,1.0,0.5,10.32,5.39,97.31
+China,East Asia,2009,1.58,0.5,13.07,3.68,98.39
+China,East Asia,2010,2.41,0.5,13.28,5.58,99.0
+China,East Asia,2011,1.0,0.5,11.1,5.75,99.0
+China,East Asia,2012,1.0,0.5,11.63,4.22,99.0
+China,East Asia,2013,1.0,0.5,9.19,3.45,99.0
+China,East Asia,2014,1.0,0.5,7.76,2.41,99.0
+China,East Asia,2015,1.0,0.5,11.56,1.73,99.0
+China,East Asia,2016,1.0,0.5,10.2,3.41,99.0
+China,East Asia,2017,1.0,0.5,16.25,3.44,99.0
+China,East Asia,2018,1.0,0.5,10.03,1.65,99.0
+China,East Asia,2019,1.0,0.5,11.19,4.08,99.0
+China,East Asia,2020,1.0,0.5,8.84,1.11,99.0
+China,East Asia,2021,1.0,0.5,13.27,2.78,99.0
+China,East Asia,2022,1.0,0.5,11.71,2.29,99.0
+China,East Asia,2023,1.0,0.5,11.18,2.3,99.0
+Nigeria,Sub-Saharan Africa,2000,25.34,8.24,32.88,17.46,85.48
+Nigeria,Sub-Saharan Africa,2001,27.42,9.18,37.84,15.8,87.66
+Nigeria,Sub-Saharan Africa,2002,27.6,8.66,33.58,17.83,88.42
+Nigeria,Sub-Saharan Africa,2003,27.43,7.18,33.33,17.78,86.94
+Nigeria,Sub-Saharan Africa,2004,26.53,6.32,30.4,15.5,86.33
+Nigeria,Sub-Saharan Africa,2005,25.34,7.12,32.42,16.35,92.32
+Nigeria,Sub-Saharan Africa,2006,24.2,6.1,28.64,15.57,88.75
+Nigeria,Sub-Saharan Africa,2007,26.28,6.36,31.79,16.05,86.68
+Nigeria,Sub-Saharan Africa,2008,25.76,5.94,33.0,15.14,89.67
+Nigeria,Sub-Saharan Africa,2009,22.3,5.98,32.72,13.7,92.97
+Nigeria,Sub-Saharan Africa,2010,24.5,5.6,28.5,16.15,91.55
+Nigeria,Sub-Saharan Africa,2011,23.51,4.36,27.91,18.5,93.89
+Nigeria,Sub-Saharan Africa,2012,21.47,4.25,28.85,16.04,91.23
+Nigeria,Sub-Saharan Africa,2013,19.12,4.63,27.94,14.05,91.61
+Nigeria,Sub-Saharan Africa,2014,22.12,5.62,28.97,14.49,94.45
+Nigeria,Sub-Saharan Africa,2015,22.49,4.43,27.33,14.48,95.06
+Nigeria,Sub-Saharan Africa,2016,20.32,4.69,31.22,15.22,91.9
+Nigeria,Sub-Saharan Africa,2017,18.48,3.83,30.82,12.73,93.04
+Nigeria,Sub-Saharan Africa,2018,19.51,4.32,32.18,14.95,93.12
+Nigeria,Sub-Saharan Africa,2019,19.77,3.54,29.2,13.53,98.56
+Nigeria,Sub-Saharan Africa,2020,15.79,2.91,28.94,12.08,94.32
+Nigeria,Sub-Saharan Africa,2021,16.67,1.49,30.33,14.21,97.91
+Nigeria,Sub-Saharan Africa,2022,16.62,3.54,28.02,13.88,98.07
+Nigeria,Sub-Saharan Africa,2023,13.87,2.89,29.64,15.84,97.05
+Ethiopia,Sub-Saharan Africa,2000,36.09,15.28,33.57,26.25,81.53
+Ethiopia,Sub-Saharan Africa,2001,34.72,15.55,35.86,25.15,86.26
+Ethiopia,Sub-Saharan Africa,2002,33.51,14.64,32.65,22.8,81.4
+Ethiopia,Sub-Saharan Africa,2003,33.9,14.92,33.4,23.62,81.71
+Ethiopia,Sub-Saharan Africa,2004,32.41,12.93,33.26,22.96,83.89
+Ethiopia,Sub-Saharan Africa,2005,31.88,14.03,33.39,21.73,84.7
+Ethiopia,Sub-Saharan Africa,2006,32.62,13.41,35.85,23.36,90.26
+Ethiopia,Sub-Saharan Africa,2007,31.36,13.33,31.2,21.85,81.71
+Ethiopia,Sub-Saharan Africa,2008,32.25,13.78,32.81,19.91,90.28
+Ethiopia,Sub-Saharan Africa,2009,30.37,12.39,34.75,20.73,85.05
+Ethiopia,Sub-Saharan Africa,2010,31.54,13.56,32.55,19.86,88.87
+Ethiopia,Sub-Saharan Africa,2011,26.5,12.67,30.24,21.25,88.11
+Ethiopia,Sub-Saharan Africa,2012,28.06,11.66,31.89,21.42,88.33
+Ethiopia,Sub-Saharan Africa,2013,29.02,11.8,34.76,23.56,89.44
+Ethiopia,Sub-Saharan Africa,2014,28.95,10.3,27.7,20.68,92.07
+Ethiopia,Sub-Saharan Africa,2015,27.65,11.85,31.91,21.24,88.22
+Ethiopia,Sub-Saharan Africa,2016,28.66,11.05,30.6,18.42,91.53
+Ethiopia,Sub-Saharan Africa,2017,27.59,10.94,30.27,21.74,89.07
+Ethiopia,Sub-Saharan Africa,2018,27.89,9.78,29.39,20.37,92.33
+Ethiopia,Sub-Saharan Africa,2019,27.21,10.43,34.02,20.61,91.69
+Ethiopia,Sub-Saharan Africa,2020,22.02,9.2,33.69,18.59,91.43
+Ethiopia,Sub-Saharan Africa,2021,24.42,8.95,30.17,19.73,90.16
+Ethiopia,Sub-Saharan Africa,2022,23.99,8.97,31.47,20.93,95.75
+Ethiopia,Sub-Saharan Africa,2023,24.15,8.47,33.95,19.99,92.37
+Bangladesh,South Asia,2000,17.12,8.22,29.42,16.43,85.32
+Bangladesh,South Asia,2001,15.36,6.75,25.95,14.31,88.96
+Bangladesh,South Asia,2002,14.61,8.24,25.56,13.11,91.35
+Bangladesh,South Asia,2003,13.91,6.12,27.4,13.86,93.51
+Bangladesh,South Asia,2004,14.27,7.08,24.03,14.1,94.45
+Bangladesh,South Asia,2005,15.55,6.2,26.37,15.13,92.47
+Bangladesh,South Asia,2006,12.98,6.18,24.86,15.19,93.33
+Bangladesh,South Asia,2007,11.48,6.14,23.37,12.98,92.28
+Bangladesh,South Asia,2008,12.49,4.96,25.28,12.24,92.71
+Bangladesh,South Asia,2009,13.73,6.74,20.45,12.34,89.97
+Bangladesh,South Asia,2010,8.06,5.75,23.2,14.17,93.3
+Bangladesh,South Asia,2011,12.35,6.29,26.31,11.01,91.17
+Bangladesh,South Asia,2012,9.61,5.78,29.28,10.62,97.24
+Bangladesh,South Asia,2013,9.82,5.59,21.99,11.07,95.1
+Bangladesh,South Asia,2014,9.72,3.69,21.5,12.17,95.32
+Bangladesh,South Asia,2015,11.15,4.61,23.54,11.95,96.17
+Bangladesh,South Asia,2016,8.92,3.89,27.46,12.19,99.0
+Bangladesh,South Asia,2017,6.04,4.44,21.56,10.2,98.39
+Bangladesh,South Asia,2018,10.12,3.16,25.31,8.73,98.44
+Bangladesh,South Asia,2019,5.52,3.32,22.01,12.38,99.0
+Bangladesh,South Asia,2020,7.15,1.88,25.2,6.81,97.14
+Bangladesh,South Asia,2021,7.6,1.86,24.63,10.24,99.0
+Bangladesh,South Asia,2022,3.95,2.82,25.22,10.2,97.87
+Bangladesh,South Asia,2023,5.57,1.85,24.36,7.12,99.0
+Pakistan,South Asia,2000,21.4,7.47,28.18,18.07,89.81
+Pakistan,South Asia,2001,21.65,7.06,29.21,13.94,91.07
+Pakistan,South Asia,2002,18.17,7.76,26.63,14.34,89.86
+Pakistan,South Asia,2003,18.41,6.12,25.96,15.58,90.42
+Pakistan,South Asia,2004,18.71,5.89,26.99,15.55,90.03
+Pakistan,South Asia,2005,16.18,7.89,20.38,13.46,89.97
+Pakistan,South Asia,2006,17.19,7.38,28.21,13.07,92.12
+Pakistan,South Asia,2007,14.97,7.15,26.47,13.7,92.49
+Pakistan,South Asia,2008,16.65,6.32,25.18,13.31,94.06
+Pakistan,South Asia,2009,13.22,6.58,21.75,13.51,91.77
+Pakistan,South Asia,2010,18.53,3.71,24.82,12.17,95.27
+Pakistan,South Asia,2011,15.64,5.24,20.01,15.87,96.1
+Pakistan,South Asia,2012,15.98,4.95,25.84,12.0,90.3
+Pakistan,South Asia,2013,12.14,4.1,24.84,10.22,96.38
+Pakistan,South Asia,2014,12.77,2.86,20.0,11.12,97.23
+Pakistan,South Asia,2015,14.96,3.49,23.6,10.29,95.67
+Pakistan,South Asia,2016,10.96,4.85,21.62,13.49,98.13
+Pakistan,South Asia,2017,9.89,3.2,23.93,10.66,96.4
+Pakistan,South Asia,2018,7.51,3.31,23.46,11.83,99.0
+Pakistan,South Asia,2019,9.48,2.53,20.66,12.24,98.56
+Pakistan,South Asia,2020,9.11,3.19,25.65,11.66,99.0
+Pakistan,South Asia,2021,10.9,2.86,22.46,12.96,97.96
+Pakistan,South Asia,2022,6.43,2.9,24.97,9.61,99.0
+Pakistan,South Asia,2023,7.74,1.94,23.59,9.68,99.0
+Democratic Republic of Congo,Sub-Saharan Africa,2000,44.08,21.96,48.77,33.11,73.49
+Democratic Republic of Congo,Sub-Saharan Africa,2001,44.62,21.53,45.81,35.62,76.31
+Democratic Republic of Congo,Sub-Saharan Africa,2002,43.77,22.18,47.67,31.02,74.22
+Democratic Republic of Congo,Sub-Saharan Africa,2003,44.92,21.92,52.39,33.44,75.38
+Democratic Republic of Congo,Sub-Saharan Africa,2004,44.32,22.18,50.54,31.69,79.95
+Democratic Republic of Congo,Sub-Saharan Africa,2005,42.8,21.9,48.0,33.57,75.45
+Democratic Republic of Congo,Sub-Saharan Africa,2006,42.75,21.56,51.83,33.27,79.76
+Democratic Republic of Congo,Sub-Saharan Africa,2007,43.08,20.09,49.13,32.7,76.57
+Democratic Republic of Congo,Sub-Saharan Africa,2008,43.72,20.32,49.85,30.97,79.78
+Democratic Republic of Congo,Sub-Saharan Africa,2009,40.0,19.27,48.05,31.81,78.79
+Democratic Republic of Congo,Sub-Saharan Africa,2010,43.12,20.59,49.48,31.99,81.9
+Democratic Republic of Congo,Sub-Saharan Africa,2011,42.84,20.08,49.72,31.52,81.23
+Democratic Republic of Congo,Sub-Saharan Africa,2012,41.52,19.68,51.7,30.12,77.73
+Democratic Republic of Congo,Sub-Saharan Africa,2013,40.17,18.91,50.31,30.11,81.36
+Democratic Republic of Congo,Sub-Saharan Africa,2014,38.41,19.65,47.85,29.54,80.96
+Democratic Republic of Congo,Sub-Saharan Africa,2015,38.84,18.34,48.45,29.78,81.3
+Democratic Republic of Congo,Sub-Saharan Africa,2016,40.04,19.83,51.05,31.44,83.38
+Democratic Republic of Congo,Sub-Saharan Africa,2017,35.94,17.69,47.7,33.47,81.74
+Democratic Republic of Congo,Sub-Saharan Africa,2018,37.17,16.35,49.34,29.75,80.44
+Democratic Republic of Congo,Sub-Saharan Africa,2019,37.61,17.98,45.24,29.77,85.09
+Democratic Republic of Congo,Sub-Saharan Africa,2020,35.82,18.12,48.67,31.54,81.51
+Democratic Republic of Congo,Sub-Saharan Africa,2021,37.89,17.12,51.73,26.81,85.17
+Democratic Republic of Congo,Sub-Saharan Africa,2022,37.44,16.57,42.6,29.3,86.74
+Democratic Republic of Congo,Sub-Saharan Africa,2023,35.14,16.97,47.31,29.93,81.75
+Indonesia,East Asia,2000,13.0,6.81,12.37,11.49,95.62
+Indonesia,East Asia,2001,14.8,8.22,12.86,9.25,90.89
+Indonesia,East Asia,2002,15.5,7.07,13.89,9.15,91.89
+Indonesia,East Asia,2003,11.97,6.7,12.31,10.77,95.72
+Indonesia,East Asia,2004,11.52,5.86,13.29,11.7,96.72
+Indonesia,East Asia,2005,15.26,6.26,11.79,10.59,92.03
+Indonesia,East Asia,2006,12.28,6.66,14.44,6.95,95.35
+Indonesia,East Asia,2007,10.19,6.07,9.04,8.99,96.64
+Indonesia,East Asia,2008,10.3,6.14,12.22,10.23,96.61
+Indonesia,East Asia,2009,12.21,5.01,9.95,10.2,99.0
+Indonesia,East Asia,2010,7.17,3.66,14.06,7.41,96.54
+Indonesia,East Asia,2011,9.6,4.69,10.9,6.96,97.55
+Indonesia,East Asia,2012,5.82,4.09,12.96,8.35,99.0
+Indonesia,East Asia,2013,9.41,4.72,7.17,5.33,99.0
+Indonesia,East Asia,2014,5.1,3.77,9.02,7.18,99.0
+Indonesia,East Asia,2015,7.49,4.54,11.01,7.89,99.0
+Indonesia,East Asia,2016,5.22,2.91,10.95,6.24,99.0
+Indonesia,East Asia,2017,5.22,3.6,6.95,4.09,99.0
+Indonesia,East Asia,2018,2.47,2.58,7.49,4.23,99.0
+Indonesia,East Asia,2019,3.23,3.72,9.85,6.47,99.0
+Indonesia,East Asia,2020,3.65,2.28,12.17,5.77,99.0
+Indonesia,East Asia,2021,4.36,2.73,6.49,5.96,99.0
+Indonesia,East Asia,2022,3.82,3.8,9.53,5.65,99.0
+Indonesia,East Asia,2023,1.0,0.95,8.74,7.6,99.0
+United States,North America,2000,1.0,3.96,5.0,1.0,95.75
+United States,North America,2001,1.0,0.5,5.0,3.59,99.0
+United States,North America,2002,1.0,0.89,5.0,1.71,99.0
+United States,North America,2003,1.0,0.5,5.0,1.0,99.0
+United States,North America,2004,1.0,0.89,5.0,1.0,99.0
+United States,North America,2005,1.0,1.97,5.0,1.0,99.0
+United States,North America,2006,1.0,1.38,5.0,1.0,99.0
+United States,North America,2007,1.0,0.5,5.0,1.0,99.0
+United States,North America,2008,1.0,0.53,5.0,1.0,99.0
+United States,North America,2009,1.0,0.5,5.0,1.0,99.0
+United States,North America,2010,1.0,0.5,5.0,1.0,99.0
+United States,North America,2011,1.0,0.5,5.0,1.0,99.0
+United States,North America,2012,1.0,1.2,5.0,1.0,99.0
+United States,North America,2013,1.0,0.5,5.0,1.0,99.0
+United States,North America,2014,1.0,0.5,5.0,1.0,99.0
+United States,North America,2015,1.0,0.5,5.0,1.0,99.0
+United States,North America,2016,1.0,0.5,5.0,1.88,99.0
+United States,North America,2017,1.0,0.5,5.0,1.0,99.0
+United States,North America,2018,1.0,0.5,5.0,1.0,99.0
+United States,North America,2019,1.0,0.5,5.0,1.11,99.0
+United States,North America,2020,1.0,0.5,5.0,1.0,99.0
+United States,North America,2021,1.0,0.5,5.0,1.0,99.0
+United States,North America,2022,1.0,0.5,5.0,1.0,99.0
+United States,North America,2023,1.0,0.5,5.0,1.0,99.0
+Brazil,Latin America,2000,7.38,5.63,12.71,3.11,96.12
+Brazil,Latin America,2001,8.72,4.5,10.57,5.76,95.78
+Brazil,Latin America,2002,4.34,4.1,13.71,4.11,99.0
+Brazil,Latin America,2003,6.96,4.06,11.3,3.85,96.31
+Brazil,Latin America,2004,6.19,3.81,9.4,6.56,97.94
+Brazil,Latin America,2005,4.09,3.44,9.02,1.56,99.0
+Brazil,Latin America,2006,2.84,1.96,9.54,3.17,97.92
+Brazil,Latin America,2007,3.93,3.07,12.74,4.7,97.89
+Brazil,Latin America,2008,1.59,4.0,11.44,4.24,99.0
+Brazil,Latin America,2009,1.17,4.9,12.69,2.36,99.0
+Brazil,Latin America,2010,1.52,2.75,9.33,1.47,99.0
+Brazil,Latin America,2011,1.0,1.78,9.78,1.0,99.0
+Brazil,Latin America,2012,1.0,2.95,12.33,2.38,99.0
+Brazil,Latin America,2013,1.0,1.61,13.28,1.7,99.0
+Brazil,Latin America,2014,1.0,2.81,9.27,1.0,99.0
+Brazil,Latin America,2015,1.0,1.71,8.72,1.29,99.0
+Brazil,Latin America,2016,1.0,0.5,10.45,2.35,99.0
+Brazil,Latin America,2017,1.0,1.88,12.4,1.59,99.0
+Brazil,Latin America,2018,1.0,0.5,6.82,1.24,99.0
+Brazil,Latin America,2019,1.0,1.06,6.24,1.0,99.0
+Brazil,Latin America,2020,1.0,0.71,8.69,1.0,99.0
+Brazil,Latin America,2021,1.0,0.5,8.12,2.29,99.0
+Brazil,Latin America,2022,1.0,0.5,5.0,1.0,99.0
+Brazil,Latin America,2023,1.0,0.5,9.81,1.0,99.0
+Sudan,Sub-Saharan Africa,2000,42.58,15.54,52.2,25.06,78.65
+Sudan,Sub-Saharan Africa,2001,41.5,15.71,44.42,26.74,80.43
+Sudan,Sub-Saharan Africa,2002,40.44,16.87,46.46,25.15,83.21
+Sudan,Sub-Saharan Africa,2003,42.33,16.03,52.43,25.14,83.02
+Sudan,Sub-Saharan Africa,2004,38.22,14.25,49.73,27.5,76.1
+Sudan,Sub-Saharan Africa,2005,39.51,14.2,48.87,27.42,82.35
+Sudan,Sub-Saharan Africa,2006,38.33,14.3,48.28,26.98,83.9
+Sudan,Sub-Saharan Africa,2007,37.88,13.42,47.74,28.73,79.09
+Sudan,Sub-Saharan Africa,2008,37.32,13.81,46.85,27.74,80.68
+Sudan,Sub-Saharan Africa,2009,38.02,13.41,48.17,26.64,85.49
+Sudan,Sub-Saharan Africa,2010,39.03,14.6,45.98,28.21,80.56
+Sudan,Sub-Saharan Africa,2011,39.6,12.75,48.99,27.29,83.5
+Sudan,Sub-Saharan Africa,2012,36.49,12.31,44.49,25.92,81.9
+Sudan,Sub-Saharan Africa,2013,38.65,13.38,46.58,24.62,88.24
+Sudan,Sub-Saharan Africa,2014,36.96,12.18,45.55,26.54,86.33
+Sudan,Sub-Saharan Africa,2015,34.66,13.06,47.26,25.18,83.55
+Sudan,Sub-Saharan Africa,2016,33.55,12.46,42.42,23.91,86.53
+Sudan,Sub-Saharan Africa,2017,34.78,11.59,45.25,22.56,87.18
+Sudan,Sub-Saharan Africa,2018,34.51,11.17,44.92,25.09,88.69
+Sudan,Sub-Saharan Africa,2019,32.34,11.92,45.09,24.9,84.24
+Sudan,Sub-Saharan Africa,2020,33.91,11.63,45.86,23.46,90.01
+Sudan,Sub-Saharan Africa,2021,33.08,10.63,45.96,22.81,86.06
+Sudan,Sub-Saharan Africa,2022,31.24,11.15,44.92,23.8,87.04
+Sudan,Sub-Saharan Africa,2023,31.49,10.57,46.34,24.98,90.84
+Somalia,Sub-Saharan Africa,2000,49.04,21.75,70.47,39.59,70.06
+Somalia,Sub-Saharan Africa,2001,49.56,20.17,67.54,38.64,67.97
+Somalia,Sub-Saharan Africa,2002,49.84,21.37,66.19,37.6,73.89
+Somalia,Sub-Saharan Africa,2003,46.91,20.27,65.21,38.98,73.97
+Somalia,Sub-Saharan Africa,2004,45.59,20.64,67.13,39.38,72.39
+Somalia,Sub-Saharan Africa,2005,46.01,20.69,65.33,38.4,74.16
+Somalia,Sub-Saharan Africa,2006,43.7,19.82,66.67,38.26,73.2
+Somalia,Sub-Saharan Africa,2007,44.57,19.09,66.48,37.04,73.31
+Somalia,Sub-Saharan Africa,2008,45.97,19.69,64.78,35.93,78.67
+Somalia,Sub-Saharan Africa,2009,41.57,18.05,65.38,38.08,73.96
+Somalia,Sub-Saharan Africa,2010,45.17,17.61,65.13,36.85,77.92
+Somalia,Sub-Saharan Africa,2011,44.7,17.26,65.52,35.12,76.49
+Somalia,Sub-Saharan Africa,2012,42.82,19.07,65.29,36.36,77.32
+Somalia,Sub-Saharan Africa,2013,39.47,18.3,65.12,36.53,78.63
+Somalia,Sub-Saharan Africa,2014,39.59,17.15,65.21,36.41,77.57
+Somalia,Sub-Saharan Africa,2015,42.56,19.34,65.9,37.49,78.15
+Somalia,Sub-Saharan Africa,2016,42.23,18.34,66.83,32.14,78.05
+Somalia,Sub-Saharan Africa,2017,42.09,16.11,62.95,35.87,78.22
+Somalia,Sub-Saharan Africa,2018,38.57,18.12,63.45,33.13,78.0
+Somalia,Sub-Saharan Africa,2019,41.68,17.03,66.93,34.22,80.88
+Somalia,Sub-Saharan Africa,2020,37.94,17.26,62.08,37.15,78.97
+Somalia,Sub-Saharan Africa,2021,36.78,16.55,62.48,33.44,83.8
+Somalia,Sub-Saharan Africa,2022,40.54,16.09,63.24,33.5,83.06
+Somalia,Sub-Saharan Africa,2023,34.31,15.69,61.55,34.2,82.28
+Yemen,Middle East & North Africa,2000,46.76,21.95,45.06,31.97,78.42
+Yemen,Middle East & North Africa,2001,44.05,21.54,45.89,32.58,75.45
+Yemen,Middle East & North Africa,2002,46.59,18.52,40.54,33.16,80.11
+Yemen,Middle East & North Africa,2003,46.72,19.43,44.04,30.78,76.5
+Yemen,Middle East & North Africa,2004,42.5,18.94,47.04,27.99,81.21
+Yemen,Middle East & North Africa,2005,44.31,19.53,41.73,28.4,79.26
+Yemen,Middle East & North Africa,2006,43.65,18.4,48.11,28.79,80.89
+Yemen,Middle East & North Africa,2007,42.72,19.23,44.73,27.12,79.95
+Yemen,Middle East & North Africa,2008,40.79,16.73,46.89,31.13,80.72
+Yemen,Middle East & North Africa,2009,41.35,17.6,44.48,30.82,84.73
+Yemen,Middle East & North Africa,2010,41.34,16.56,46.41,27.36,81.34
+Yemen,Middle East & North Africa,2011,41.3,17.11,44.97,27.9,81.25
+Yemen,Middle East & North Africa,2012,40.66,16.92,43.91,25.98,85.92
+Yemen,Middle East & North Africa,2013,37.42,17.05,45.3,29.47,83.57
+Yemen,Middle East & North Africa,2014,38.39,17.03,40.67,24.17,84.21
+Yemen,Middle East & North Africa,2015,39.02,16.72,43.97,29.55,84.76
+Yemen,Middle East & North Africa,2016,38.83,16.05,40.96,28.41,80.77
+Yemen,Middle East & North Africa,2017,34.9,17.51,44.34,27.45,89.44
+Yemen,Middle East & North Africa,2018,38.11,15.22,41.78,28.99,85.9
+Yemen,Middle East & North Africa,2019,36.55,14.54,41.66,26.54,89.24
+Yemen,Middle East & North Africa,2020,38.55,15.76,44.07,25.9,85.44
+Yemen,Middle East & North Africa,2021,35.3,15.67,40.27,24.57,89.3
+Yemen,Middle East & North Africa,2022,32.26,13.83,42.06,29.49,86.94
+Yemen,Middle East & North Africa,2023,35.06,14.52,42.15,22.6,91.56
+Afghanistan,South Asia,2000,48.24,17.07,46.61,33.88,78.43
+Afghanistan,South Asia,2001,49.59,19.12,50.56,32.5,75.19
+Afghanistan,South Asia,2002,49.25,17.57,54.53,30.84,75.12
+Afghanistan,South Asia,2003,52.11,17.22,50.91,31.92,78.81
+Afghanistan,South Asia,2004,48.42,18.47,46.11,31.71,78.62
+Afghanistan,South Asia,2005,47.34,17.57,47.36,29.66,78.27
+Afghanistan,South Asia,2006,43.87,16.88,47.91,30.41,83.75
+Afghanistan,South Asia,2007,43.75,14.89,49.4,29.36,81.79
+Afghanistan,South Asia,2008,44.44,16.9,45.89,30.49,82.56
+Afghanistan,South Asia,2009,45.51,16.72,45.96,30.94,81.27
+Afghanistan,South Asia,2010,45.61,16.57,49.42,29.44,79.87
+Afghanistan,South Asia,2011,43.9,16.28,48.66,30.01,77.38
+Afghanistan,South Asia,2012,43.58,16.37,46.77,30.63,81.67
+Afghanistan,South Asia,2013,42.36,15.03,47.76,27.01,81.91
+Afghanistan,South Asia,2014,44.44,15.46,47.02,28.67,81.64
+Afghanistan,South Asia,2015,41.37,14.28,49.05,30.29,84.88
+Afghanistan,South Asia,2016,42.15,15.58,48.01,30.81,84.97
+Afghanistan,South Asia,2017,39.31,14.53,49.0,29.31,83.45
+Afghanistan,South Asia,2018,39.76,13.71,48.7,30.41,81.86
+Afghanistan,South Asia,2019,39.8,13.22,44.14,30.16,87.76
+Afghanistan,South Asia,2020,39.01,13.42,46.2,27.08,89.97
+Afghanistan,South Asia,2021,41.11,14.23,46.76,25.95,86.08
+Afghanistan,South Asia,2022,37.71,12.78,49.2,30.4,86.7
+Afghanistan,South Asia,2023,38.73,13.32,44.82,29.15,90.66
+Haiti,Latin America,2000,46.41,23.88,54.92,36.82,75.55
+Haiti,Latin America,2001,47.14,24.18,53.9,37.94,72.7
+Haiti,Latin America,2002,45.28,24.11,54.04,35.09,76.45
+Haiti,Latin America,2003,45.81,25.19,57.16,36.26,74.09
+Haiti,Latin America,2004,42.77,23.11,56.79,34.68,73.53
+Haiti,Latin America,2005,46.07,23.47,53.57,36.18,73.15
+Haiti,Latin America,2006,43.29,24.08,54.28,35.89,78.65
+Haiti,Latin America,2007,44.86,22.57,53.53,31.87,79.69
+Haiti,Latin America,2008,43.51,21.85,50.02,33.7,76.74
+Haiti,Latin America,2009,42.43,21.24,51.35,34.64,82.59
+Haiti,Latin America,2010,42.35,22.44,50.32,34.0,75.32
+Haiti,Latin America,2011,41.13,23.3,51.4,34.08,76.6
+Haiti,Latin America,2012,41.64,21.39,49.29,33.48,82.75
+Haiti,Latin America,2013,41.08,21.54,51.39,32.78,82.57
+Haiti,Latin America,2014,39.51,21.34,53.24,31.44,75.32
+Haiti,Latin America,2015,37.6,19.69,54.86,31.55,79.3
+Haiti,Latin America,2016,39.61,20.12,53.76,36.21,83.51
+Haiti,Latin America,2017,39.56,19.84,51.39,32.78,84.01
+Haiti,Latin America,2018,37.89,19.93,54.73,33.97,78.94
+Haiti,Latin America,2019,38.27,19.47,57.06,31.98,83.21
+Haiti,Latin America,2020,38.41,20.77,52.62,32.91,85.18
+Haiti,Latin America,2021,36.43,19.28,52.88,32.91,83.82
+Haiti,Latin America,2022,36.7,20.15,50.71,29.17,83.15
+Haiti,Latin America,2023,36.53,18.74,50.65,30.51,85.47
+Zimbabwe,Sub-Saharan Africa,2000,28.13,15.5,37.6,24.79,81.85
+Zimbabwe,Sub-Saharan Africa,2001,26.51,16.32,39.3,23.15,82.86
+Zimbabwe,Sub-Saharan Africa,2002,24.22,15.59,43.95,22.48,86.06
+Zimbabwe,Sub-Saharan Africa,2003,24.87,14.96,40.99,21.6,83.82
+Zimbabwe,Sub-Saharan Africa,2004,25.4,15.48,38.9,22.94,85.19
+Zimbabwe,Sub-Saharan Africa,2005,25.02,14.35,38.26,20.71,85.76
+Zimbabwe,Sub-Saharan Africa,2006,22.97,15.65,38.25,18.23,86.18
+Zimbabwe,Sub-Saharan Africa,2007,23.51,14.1,40.13,19.84,84.85
+Zimbabwe,Sub-Saharan Africa,2008,23.1,14.62,40.71,21.63,88.04
+Zimbabwe,Sub-Saharan Africa,2009,21.53,14.43,37.74,22.47,89.5
+Zimbabwe,Sub-Saharan Africa,2010,19.02,14.28,40.87,24.01,86.12
+Zimbabwe,Sub-Saharan Africa,2011,18.76,14.19,39.98,18.18,92.77
+Zimbabwe,Sub-Saharan Africa,2012,19.72,12.8,40.5,23.4,88.24
+Zimbabwe,Sub-Saharan Africa,2013,20.65,12.08,38.7,22.42,92.67
+Zimbabwe,Sub-Saharan Africa,2014,18.58,13.35,38.99,19.48,86.64
+Zimbabwe,Sub-Saharan Africa,2015,18.12,11.54,39.11,18.19,86.22
+Zimbabwe,Sub-Saharan Africa,2016,18.77,12.59,36.86,15.73,90.57
+Zimbabwe,Sub-Saharan Africa,2017,16.48,10.74,37.84,18.42,90.14
+Zimbabwe,Sub-Saharan Africa,2018,17.72,11.71,37.22,19.1,92.03
+Zimbabwe,Sub-Saharan Africa,2019,15.35,11.44,39.09,18.27,97.66
+Zimbabwe,Sub-Saharan Africa,2020,16.2,11.47,38.15,19.34,94.38
+Zimbabwe,Sub-Saharan Africa,2021,14.86,11.08,37.0,17.35,93.33
+Zimbabwe,Sub-Saharan Africa,2022,14.95,11.67,35.8,18.37,94.67
+Zimbabwe,Sub-Saharan Africa,2023,14.37,11.29,38.34,15.39,97.67
+Kenya,Sub-Saharan Africa,2000,25.07,12.58,31.94,19.92,85.98
+Kenya,Sub-Saharan Africa,2001,28.21,13.13,29.31,18.33,85.83
+Kenya,Sub-Saharan Africa,2002,24.68,11.42,29.08,19.66,86.77
+Kenya,Sub-Saharan Africa,2003,25.79,12.02,27.46,18.93,88.42
+Kenya,Sub-Saharan Africa,2004,23.68,11.69,23.13,18.7,86.54
+Kenya,Sub-Saharan Africa,2005,20.48,11.31,26.6,16.13,89.37
+Kenya,Sub-Saharan Africa,2006,22.34,10.57,29.63,18.59,86.58
+Kenya,Sub-Saharan Africa,2007,23.88,11.47,27.34,18.42,90.32
+Kenya,Sub-Saharan Africa,2008,22.87,10.18,27.57,18.14,90.52
+Kenya,Sub-Saharan Africa,2009,23.23,7.58,27.11,17.27,93.32
+Kenya,Sub-Saharan Africa,2010,21.38,9.95,25.07,18.34,88.89
+Kenya,Sub-Saharan Africa,2011,21.09,12.15,25.4,16.19,89.13
+Kenya,Sub-Saharan Africa,2012,20.18,8.08,24.26,17.36,93.56
+Kenya,Sub-Saharan Africa,2013,16.86,9.36,28.49,15.17,95.61
+Kenya,Sub-Saharan Africa,2014,21.67,8.12,26.06,17.9,94.4
+Kenya,Sub-Saharan Africa,2015,18.85,7.88,27.97,16.24,91.09
+Kenya,Sub-Saharan Africa,2016,13.26,7.71,25.91,17.8,90.89
+Kenya,Sub-Saharan Africa,2017,17.66,7.96,28.96,13.27,94.18
+Kenya,Sub-Saharan Africa,2018,17.04,7.04,26.27,17.38,91.92
+Kenya,Sub-Saharan Africa,2019,15.73,6.11,24.86,15.54,96.51
+Kenya,Sub-Saharan Africa,2020,16.65,7.23,28.05,16.4,91.5
+Kenya,Sub-Saharan Africa,2021,17.31,6.53,24.28,14.86,94.48
+Kenya,Sub-Saharan Africa,2022,16.65,5.36,26.61,16.75,97.28
+Kenya,Sub-Saharan Africa,2023,16.03,5.15,22.06,14.72,95.71
+Tanzania,Sub-Saharan Africa,2000,29.42,11.34,37.32,21.18,83.78
+Tanzania,Sub-Saharan Africa,2001,31.32,12.25,39.75,21.82,86.3
+Tanzania,Sub-Saharan Africa,2002,31.14,12.02,36.93,22.02,82.25
+Tanzania,Sub-Saharan Africa,2003,31.86,12.47,37.6,20.4,87.21
+Tanzania,Sub-Saharan Africa,2004,29.4,12.13,40.08,19.67,82.81
+Tanzania,Sub-Saharan Africa,2005,28.83,11.87,37.71,22.14,84.04
+Tanzania,Sub-Saharan Africa,2006,25.73,10.97,35.59,19.71,86.45
+Tanzania,Sub-Saharan Africa,2007,29.56,11.27,36.63,21.92,91.55
+Tanzania,Sub-Saharan Africa,2008,27.51,11.43,41.58,21.1,87.23
+Tanzania,Sub-Saharan Africa,2009,27.8,9.43,35.9,19.21,88.37
+Tanzania,Sub-Saharan Africa,2010,26.92,9.14,40.43,19.45,87.93
+Tanzania,Sub-Saharan Africa,2011,28.39,10.34,37.74,20.02,89.47
+Tanzania,Sub-Saharan Africa,2012,25.49,9.59,38.42,18.17,90.83
+Tanzania,Sub-Saharan Africa,2013,24.06,10.34,36.02,18.38,86.64
+Tanzania,Sub-Saharan Africa,2014,23.78,9.69,39.47,16.01,88.56
+Tanzania,Sub-Saharan Africa,2015,24.75,8.34,41.12,19.5,93.6
+Tanzania,Sub-Saharan Africa,2016,25.21,8.41,34.68,21.98,90.67
+Tanzania,Sub-Saharan Africa,2017,22.1,8.4,35.37,16.8,92.74
+Tanzania,Sub-Saharan Africa,2018,22.84,8.07,33.03,15.95,92.7
+Tanzania,Sub-Saharan Africa,2019,23.8,8.45,35.78,16.07,95.23
+Tanzania,Sub-Saharan Africa,2020,24.4,8.08,39.06,18.82,97.05
+Tanzania,Sub-Saharan Africa,2021,21.57,6.02,35.77,18.24,92.05
+Tanzania,Sub-Saharan Africa,2022,17.12,7.02,35.78,17.25,97.69
+Tanzania,Sub-Saharan Africa,2023,21.45,7.64,37.24,16.51,94.77
+Uganda,Sub-Saharan Africa,2000,35.3,11.95,33.19,23.62,81.46
+Uganda,Sub-Saharan Africa,2001,35.06,14.74,34.7,25.19,83.86
+Uganda,Sub-Saharan Africa,2002,34.88,14.29,37.09,25.01,83.52
+Uganda,Sub-Saharan Africa,2003,34.3,13.12,30.34,23.56,85.75
+Uganda,Sub-Saharan Africa,2004,31.74,11.27,32.27,22.02,85.46
+Uganda,Sub-Saharan Africa,2005,33.93,13.4,31.07,23.18,87.99
+Uganda,Sub-Saharan Africa,2006,35.19,10.69,29.49,23.78,82.84
+Uganda,Sub-Saharan Africa,2007,31.42,12.24,33.25,24.51,83.13
+Uganda,Sub-Saharan Africa,2008,32.09,11.14,34.08,22.94,86.85
+Uganda,Sub-Saharan Africa,2009,33.33,11.88,35.81,22.03,88.32
+Uganda,Sub-Saharan Africa,2010,30.1,10.56,30.53,25.6,85.31
+Uganda,Sub-Saharan Africa,2011,31.98,11.24,33.31,22.3,87.67
+Uganda,Sub-Saharan Africa,2012,29.15,11.76,30.49,22.04,88.49
+Uganda,Sub-Saharan Africa,2013,30.32,11.06,31.59,21.48,87.07
+Uganda,Sub-Saharan Africa,2014,30.1,10.77,31.15,22.14,89.61
+Uganda,Sub-Saharan Africa,2015,28.28,10.68,36.05,19.12,90.11
+Uganda,Sub-Saharan Africa,2016,26.02,8.57,31.25,19.95,86.73
+Uganda,Sub-Saharan Africa,2017,29.35,9.23,31.17,20.56,92.39
+Uganda,Sub-Saharan Africa,2018,25.87,8.79,27.37,20.27,87.46
+Uganda,Sub-Saharan Africa,2019,27.26,8.15,30.87,18.52,91.14
+Uganda,Sub-Saharan Africa,2020,27.99,8.15,29.58,18.89,92.64
+Uganda,Sub-Saharan Africa,2021,28.02,7.73,30.74,16.14,90.91
+Uganda,Sub-Saharan Africa,2022,24.75,8.34,27.94,21.88,91.62
+Uganda,Sub-Saharan Africa,2023,25.84,5.9,27.88,22.38,91.45
+Mozambique,Sub-Saharan Africa,2000,42.12,17.07,47.91,26.82,80.2
+Mozambique,Sub-Saharan Africa,2001,40.3,16.72,50.67,28.92,80.81
+Mozambique,Sub-Saharan Africa,2002,41.33,17.69,48.71,25.28,76.29
+Mozambique,Sub-Saharan Africa,2003,39.5,16.54,45.69,29.97,81.01
+Mozambique,Sub-Saharan Africa,2004,40.27,16.47,50.47,25.7,82.23
+Mozambique,Sub-Saharan Africa,2005,40.48,18.36,49.62,28.4,80.65
+Mozambique,Sub-Saharan Africa,2006,40.52,15.14,43.72,27.86,82.15
+Mozambique,Sub-Saharan Africa,2007,37.01,14.14,48.18,28.51,80.4
+Mozambique,Sub-Saharan Africa,2008,36.32,16.35,48.83,27.46,87.59
+Mozambique,Sub-Saharan Africa,2009,38.61,15.08,45.26,26.54,80.09
+Mozambique,Sub-Saharan Africa,2010,36.4,16.25,47.0,27.74,79.82
+Mozambique,Sub-Saharan Africa,2011,39.77,15.21,45.85,29.15,80.43
+Mozambique,Sub-Saharan Africa,2012,40.24,14.2,43.41,25.31,81.75
+Mozambique,Sub-Saharan Africa,2013,37.46,13.75,41.57,23.68,81.3
+Mozambique,Sub-Saharan Africa,2014,37.02,14.14,43.69,25.34,85.3
+Mozambique,Sub-Saharan Africa,2015,34.26,13.08,44.52,28.63,84.85
+Mozambique,Sub-Saharan Africa,2016,37.09,13.03,47.06,27.35,86.49
+Mozambique,Sub-Saharan Africa,2017,33.34,13.67,44.71,25.15,88.62
+Mozambique,Sub-Saharan Africa,2018,32.48,13.95,46.13,25.18,88.15
+Mozambique,Sub-Saharan Africa,2019,31.22,13.41,46.05,28.33,89.13
+Mozambique,Sub-Saharan Africa,2020,31.88,11.34,43.71,26.29,88.89
+Mozambique,Sub-Saharan Africa,2021,29.67,10.77,47.81,24.38,88.74
+Mozambique,Sub-Saharan Africa,2022,31.14,12.04,46.14,23.62,91.75
+Mozambique,Sub-Saharan Africa,2023,28.87,12.7,45.43,22.39,93.05
+Madagascar,Sub-Saharan Africa,2000,49.38,19.56,51.06,34.57,78.47
+Madagascar,Sub-Saharan Africa,2001,46.25,20.99,49.98,30.72,79.17
+Madagascar,Sub-Saharan Africa,2002,45.89,20.93,54.42,32.28,76.59
+Madagascar,Sub-Saharan Africa,2003,49.93,20.65,48.68,32.02,80.57
+Madagascar,Sub-Saharan Africa,2004,46.01,20.83,51.07,31.27,77.23
+Madagascar,Sub-Saharan Africa,2005,42.39,19.58,52.56,30.7,76.76
+Madagascar,Sub-Saharan Africa,2006,46.66,18.18,49.85,28.73,78.74
+Madagascar,Sub-Saharan Africa,2007,43.93,19.43,55.18,28.58,77.1
+Madagascar,Sub-Saharan Africa,2008,42.07,19.79,49.0,26.44,79.47
+Madagascar,Sub-Saharan Africa,2009,41.82,17.93,50.42,31.7,83.19
+Madagascar,Sub-Saharan Africa,2010,39.66,19.3,51.91,29.54,82.16
+Madagascar,Sub-Saharan Africa,2011,40.95,16.31,49.47,29.6,77.84
+Madagascar,Sub-Saharan Africa,2012,42.12,19.28,50.85,29.87,84.56
+Madagascar,Sub-Saharan Africa,2013,43.62,16.41,47.44,28.92,82.54
+Madagascar,Sub-Saharan Africa,2014,37.71,18.02,48.44,29.75,82.17
+Madagascar,Sub-Saharan Africa,2015,42.52,16.66,49.06,29.82,83.11
+Madagascar,Sub-Saharan Africa,2016,38.78,17.94,48.56,28.36,83.99
+Madagascar,Sub-Saharan Africa,2017,39.33,16.72,45.49,30.32,83.55
+Madagascar,Sub-Saharan Africa,2018,40.19,16.64,49.29,26.06,83.22
+Madagascar,Sub-Saharan Africa,2019,36.67,15.81,46.23,28.31,89.36
+Madagascar,Sub-Saharan Africa,2020,35.98,17.04,46.79,25.13,83.17
+Madagascar,Sub-Saharan Africa,2021,35.85,14.67,48.97,26.85,89.6
+Madagascar,Sub-Saharan Africa,2022,38.35,15.43,48.74,25.97,86.82
+Madagascar,Sub-Saharan Africa,2023,35.31,15.47,49.47,26.81,90.29
+Chad,Sub-Saharan Africa,2000,49.86,24.29,56.11,36.26,70.92
+Chad,Sub-Saharan Africa,2001,48.27,24.59,56.95,33.39,73.97
+Chad,Sub-Saharan Africa,2002,47.68,22.74,56.12,36.06,76.52
+Chad,Sub-Saharan Africa,2003,46.85,22.64,52.49,35.02,72.06
+Chad,Sub-Saharan Africa,2004,46.39,22.54,57.95,32.72,72.69
+Chad,Sub-Saharan Africa,2005,46.21,22.76,57.92,36.14,75.14
+Chad,Sub-Saharan Africa,2006,46.29,21.23,53.85,33.99,75.84
+Chad,Sub-Saharan Africa,2007,41.35,23.7,51.89,33.09,78.95
+Chad,Sub-Saharan Africa,2008,43.83,22.51,54.49,33.78,80.35
+Chad,Sub-Saharan Africa,2009,42.94,22.16,55.37,33.59,79.02
+Chad,Sub-Saharan Africa,2010,41.32,20.68,54.49,34.21,80.48
+Chad,Sub-Saharan Africa,2011,45.24,20.97,54.5,33.18,76.89
+Chad,Sub-Saharan Africa,2012,43.6,20.27,53.19,30.73,78.25
+Chad,Sub-Saharan Africa,2013,41.18,20.17,53.2,34.83,79.46
+Chad,Sub-Saharan Africa,2014,41.66,20.91,54.02,30.45,79.46
+Chad,Sub-Saharan Africa,2015,41.23,19.48,56.05,28.13,81.01
+Chad,Sub-Saharan Africa,2016,41.09,20.9,51.86,32.48,84.92
+Chad,Sub-Saharan Africa,2017,43.09,19.79,52.81,34.07,83.44
+Chad,Sub-Saharan Africa,2018,42.14,21.0,51.26,32.32,83.18
+Chad,Sub-Saharan Africa,2019,40.07,19.31,58.42,31.11,82.7
+Chad,Sub-Saharan Africa,2020,39.78,18.95,54.28,29.62,81.99
+Chad,Sub-Saharan Africa,2021,35.74,18.39,52.32,29.34,83.4
+Chad,Sub-Saharan Africa,2022,38.62,17.63,54.68,32.14,81.78
+Chad,Sub-Saharan Africa,2023,34.96,19.75,54.33,31.44,84.1
+Niger,Sub-Saharan Africa,2000,50.78,21.81,59.67,36.38,75.53
+Niger,Sub-Saharan Africa,2001,48.02,23.47,64.56,38.2,71.43
+Niger,Sub-Saharan Africa,2002,49.35,20.4,63.59,37.36,73.39
+Niger,Sub-Saharan Africa,2003,50.24,23.24,63.66,34.63,72.18
+Niger,Sub-Saharan Africa,2004,46.85,22.81,62.14,34.31,76.34
+Niger,Sub-Saharan Africa,2005,49.47,20.1,61.23,37.47,75.33
+Niger,Sub-Saharan Africa,2006,47.94,20.68,60.63,35.63,74.48
+Niger,Sub-Saharan Africa,2007,45.24,20.77,56.74,34.95,75.58
+Niger,Sub-Saharan Africa,2008,45.64,20.72,59.61,33.51,76.77
+Niger,Sub-Saharan Africa,2009,42.76,18.7,63.26,34.76,78.42
+Niger,Sub-Saharan Africa,2010,44.27,19.41,59.33,36.22,79.08
+Niger,Sub-Saharan Africa,2011,42.98,19.15,62.91,32.05,77.23
+Niger,Sub-Saharan Africa,2012,44.86,19.7,60.37,33.24,78.48
+Niger,Sub-Saharan Africa,2013,44.25,19.63,62.44,35.36,81.84
+Niger,Sub-Saharan Africa,2014,40.65,20.01,63.08,31.53,78.63
+Niger,Sub-Saharan Africa,2015,42.26,18.97,62.06,34.78,79.71
+Niger,Sub-Saharan Africa,2016,40.03,18.57,58.31,31.46,81.68
+Niger,Sub-Saharan Africa,2017,41.83,17.57,61.55,33.79,77.95
+Niger,Sub-Saharan Africa,2018,42.9,18.08,61.26,33.68,81.52
+Niger,Sub-Saharan Africa,2019,40.26,19.25,64.35,33.34,82.55
+Niger,Sub-Saharan Africa,2020,41.99,17.75,58.41,32.03,82.19
+Niger,Sub-Saharan Africa,2021,37.64,18.59,58.7,30.66,82.93
+Niger,Sub-Saharan Africa,2022,39.18,17.87,59.29,32.27,83.44
+Niger,Sub-Saharan Africa,2023,35.85,16.78,57.49,30.0,87.03
+Mali,Sub-Saharan Africa,2000,33.29,13.06,37.24,24.89,81.57
+Mali,Sub-Saharan Africa,2001,35.47,12.74,38.4,23.7,83.82
+Mali,Sub-Saharan Africa,2002,35.51,13.44,34.49,21.97,81.15
+Mali,Sub-Saharan Africa,2003,31.0,14.19,39.83,23.72,81.85
+Mali,Sub-Saharan Africa,2004,32.17,11.61,31.96,23.45,85.15
+Mali,Sub-Saharan Africa,2005,30.7,11.03,36.72,23.28,83.22
+Mali,Sub-Saharan Africa,2006,31.5,12.16,38.09,21.34,88.0
+Mali,Sub-Saharan Africa,2007,30.54,11.01,36.5,20.41,86.21
+Mali,Sub-Saharan Africa,2008,32.25,10.56,35.33,23.84,85.53
+Mali,Sub-Saharan Africa,2009,29.9,10.46,35.46,21.46,88.74
+Mali,Sub-Saharan Africa,2010,28.29,9.37,34.39,23.34,84.89
+Mali,Sub-Saharan Africa,2011,28.4,8.91,33.41,20.7,87.64
+Mali,Sub-Saharan Africa,2012,25.72,9.9,35.77,19.76,88.13
+Mali,Sub-Saharan Africa,2013,29.45,8.04,37.55,21.9,87.14
+Mali,Sub-Saharan Africa,2014,26.4,9.05,33.45,22.15,87.96
+Mali,Sub-Saharan Africa,2015,25.94,8.85,32.19,20.57,91.33
+Mali,Sub-Saharan Africa,2016,23.73,8.56,34.69,22.6,90.2
+Mali,Sub-Saharan Africa,2017,25.61,7.18,32.35,22.1,88.46
+Mali,Sub-Saharan Africa,2018,22.17,8.88,32.56,21.81,88.94
+Mali,Sub-Saharan Africa,2019,24.72,7.22,33.73,20.41,92.93
+Mali,Sub-Saharan Africa,2020,23.92,8.23,31.37,21.36,94.49
+Mali,Sub-Saharan Africa,2021,24.17,6.45,28.8,19.43,90.31
+Mali,Sub-Saharan Africa,2022,22.46,8.66,32.05,17.46,91.8
+Mali,Sub-Saharan Africa,2023,24.22,6.84,33.73,22.2,93.36
+Burkina Faso,Sub-Saharan Africa,2000,35.87,11.34,34.08,21.38,84.61
+Burkina Faso,Sub-Saharan Africa,2001,33.35,9.02,33.56,25.45,80.89
+Burkina Faso,Sub-Saharan Africa,2002,31.39,9.39,35.0,20.89,83.91
+Burkina Faso,Sub-Saharan Africa,2003,33.35,9.85,33.42,21.26,80.25
+Burkina Faso,Sub-Saharan Africa,2004,33.35,8.92,30.24,20.44,82.15
+Burkina Faso,Sub-Saharan Africa,2005,32.35,9.83,34.3,20.42,84.5
+Burkina Faso,Sub-Saharan Africa,2006,29.81,9.63,31.02,16.65,86.01
+Burkina Faso,Sub-Saharan Africa,2007,32.66,9.97,30.07,19.13,86.73
+Burkina Faso,Sub-Saharan Africa,2008,29.66,9.67,31.67,20.49,85.97
+Burkina Faso,Sub-Saharan Africa,2009,29.56,7.16,32.23,20.03,88.98
+Burkina Faso,Sub-Saharan Africa,2010,31.67,7.82,33.0,19.49,90.81
+Burkina Faso,Sub-Saharan Africa,2011,28.27,7.19,28.69,20.36,88.32
+Burkina Faso,Sub-Saharan Africa,2012,26.1,7.84,29.99,16.48,85.92
+Burkina Faso,Sub-Saharan Africa,2013,28.93,7.55,30.32,19.27,93.4
+Burkina Faso,Sub-Saharan Africa,2014,29.98,6.78,33.35,19.18,89.65
+Burkina Faso,Sub-Saharan Africa,2015,25.1,6.98,31.69,16.21,91.78
+Burkina Faso,Sub-Saharan Africa,2016,24.59,6.66,31.67,18.97,90.93
+Burkina Faso,Sub-Saharan Africa,2017,26.48,4.83,32.16,19.78,91.06
+Burkina Faso,Sub-Saharan Africa,2018,27.31,6.13,32.29,14.6,90.96
+Burkina Faso,Sub-Saharan Africa,2019,22.55,5.02,31.96,17.34,92.43
+Burkina Faso,Sub-Saharan Africa,2020,23.04,6.1,28.56,16.8,92.04
+Burkina Faso,Sub-Saharan Africa,2021,26.56,5.42,29.78,17.99,91.18
+Burkina Faso,Sub-Saharan Africa,2022,22.13,5.17,32.49,18.18,93.55
+Burkina Faso,Sub-Saharan Africa,2023,21.86,6.18,27.28,14.95,95.37
+Cambodia,East Asia,2000,10.23,6.59,21.67,12.45,90.36
+Cambodia,East Asia,2001,9.3,7.64,24.34,11.45,90.71
+Cambodia,East Asia,2002,6.81,8.25,27.1,11.02,92.93
+Cambodia,East Asia,2003,8.87,4.38,21.81,7.49,94.67
+Cambodia,East Asia,2004,10.06,5.3,23.78,12.15,93.63
+Cambodia,East Asia,2005,8.7,5.66,25.59,10.32,95.26
+Cambodia,East Asia,2006,11.46,4.69,15.99,10.14,95.98
+Cambodia,East Asia,2007,6.76,5.63,24.32,7.16,93.07
+Cambodia,East Asia,2008,8.11,4.19,20.61,10.11,93.22
+Cambodia,East Asia,2009,4.22,4.32,21.93,10.54,93.54
+Cambodia,East Asia,2010,5.2,5.07,18.86,7.75,99.0
+Cambodia,East Asia,2011,5.39,3.3,21.39,9.9,98.03
+Cambodia,East Asia,2012,5.38,3.33,24.22,10.35,96.31
+Cambodia,East Asia,2013,5.02,3.06,21.18,8.81,98.77
+Cambodia,East Asia,2014,6.7,4.05,19.09,6.76,99.0
+Cambodia,East Asia,2015,5.1,4.98,17.82,9.51,98.1
+Cambodia,East Asia,2016,6.18,2.68,22.71,11.77,99.0
+Cambodia,East Asia,2017,1.92,2.24,18.3,6.81,98.68
+Cambodia,East Asia,2018,6.17,1.85,20.35,8.25,99.0
+Cambodia,East Asia,2019,4.78,1.06,17.34,6.02,99.0
+Cambodia,East Asia,2020,2.35,3.54,15.93,8.11,99.0
+Cambodia,East Asia,2021,1.0,2.08,20.59,6.03,99.0
+Cambodia,East Asia,2022,1.0,2.06,21.83,5.55,99.0
+Cambodia,East Asia,2023,1.0,1.32,19.4,6.07,99.0
+Myanmar,East Asia,2000,17.89,9.03,19.76,12.42,91.62
+Myanmar,East Asia,2001,15.07,8.15,18.71,13.54,89.58
+Myanmar,East Asia,2002,15.84,6.17,21.45,10.48,91.14
+Myanmar,East Asia,2003,17.75,8.21,20.71,10.46,92.16
+Myanmar,East Asia,2004,13.59,6.48,22.48,8.44,94.06
+Myanmar,East Asia,2005,14.9,7.59,21.22,12.41,93.36
+Myanmar,East Asia,2006,10.98,6.6,15.92,12.91,97.93
+Myanmar,East Asia,2007,13.92,6.88,15.14,9.32,91.95
+Myanmar,East Asia,2008,13.03,4.64,14.77,10.35,94.61
+Myanmar,East Asia,2009,11.8,6.06,11.56,9.96,96.52
+Myanmar,East Asia,2010,12.01,6.71,16.62,10.14,96.97
+Myanmar,East Asia,2011,12.16,5.15,15.73,8.92,96.03
+Myanmar,East Asia,2012,8.19,4.47,15.84,8.03,94.5
+Myanmar,East Asia,2013,8.77,3.49,15.77,9.38,98.14
+Myanmar,East Asia,2014,7.27,5.26,15.43,8.84,98.65
+Myanmar,East Asia,2015,10.77,4.41,13.93,7.85,97.14
+Myanmar,East Asia,2016,8.07,4.52,19.06,9.08,95.79
+Myanmar,East Asia,2017,7.4,3.97,16.73,10.36,99.0
+Myanmar,East Asia,2018,7.07,2.77,14.37,8.22,99.0
+Myanmar,East Asia,2019,4.5,2.12,18.63,9.59,99.0
+Myanmar,East Asia,2020,5.23,3.42,12.09,7.15,99.0
+Myanmar,East Asia,2021,7.62,2.68,15.46,7.34,96.95
+Myanmar,East Asia,2022,5.33,1.62,16.96,5.24,99.0
+Myanmar,East Asia,2023,4.1,2.64,13.79,6.73,99.0
+Nepal,South Asia,2000,21.72,9.54,24.93,17.88,89.99
+Nepal,South Asia,2001,26.27,7.92,24.48,14.32,89.64
+Nepal,South Asia,2002,24.49,8.44,23.81,17.32,87.98
+Nepal,South Asia,2003,22.31,9.01,24.97,14.89,86.25
+Nepal,South Asia,2004,22.59,5.8,21.86,14.51,91.3
+Nepal,South Asia,2005,22.7,6.61,25.96,13.38,86.5
+Nepal,South Asia,2006,23.55,6.69,24.89,13.64,89.48
+Nepal,South Asia,2007,19.91,6.95,24.64,16.05,94.45
+Nepal,South Asia,2008,22.01,5.74,25.68,14.63,93.77
+Nepal,South Asia,2009,20.12,6.41,23.25,12.55,88.92
+Nepal,South Asia,2010,19.6,7.22,22.26,13.99,92.88
+Nepal,South Asia,2011,21.22,4.85,24.3,13.52,93.46
+Nepal,South Asia,2012,19.88,5.5,23.1,12.67,96.37
+Nepal,South Asia,2013,18.9,6.1,23.46,14.78,96.34
+Nepal,South Asia,2014,18.62,5.79,23.08,16.23,95.31
+Nepal,South Asia,2015,18.32,5.41,21.1,14.32,94.71
+Nepal,South Asia,2016,16.58,4.18,17.42,13.44,96.09
+Nepal,South Asia,2017,16.87,4.71,21.75,13.67,95.28
+Nepal,South Asia,2018,14.51,3.87,21.99,12.88,97.59
+Nepal,South Asia,2019,19.29,2.1,22.1,11.62,98.84
+Nepal,South Asia,2020,15.92,3.36,19.15,11.26,97.41
+Nepal,South Asia,2021,12.99,4.09,23.88,10.71,94.9
+Nepal,South Asia,2022,13.38,1.85,22.24,10.52,95.82
+Nepal,South Asia,2023,11.9,1.68,22.34,10.21,99.0
+Bolivia,Latin America,2000,8.21,8.42,20.61,8.47,91.84
+Bolivia,Latin America,2001,12.34,5.51,24.2,10.41,89.89
+Bolivia,Latin America,2002,8.47,5.89,19.61,7.34,92.14
+Bolivia,Latin America,2003,11.57,6.06,22.8,9.47,94.25
+Bolivia,Latin America,2004,7.36,6.61,23.33,7.69,95.54
+Bolivia,Latin America,2005,7.33,4.69,24.52,8.09,97.4
+Bolivia,Latin America,2006,5.09,5.23,17.91,7.56,92.31
+Bolivia,Latin America,2007,7.23,5.35,19.79,7.88,93.45
+Bolivia,Latin America,2008,9.85,4.55,18.01,8.81,99.0
+Bolivia,Latin America,2009,4.84,3.98,19.14,6.45,97.01
+Bolivia,Latin America,2010,5.91,3.44,23.57,9.78,96.23
+Bolivia,Latin America,2011,6.11,4.28,21.51,9.35,98.85
+Bolivia,Latin America,2012,5.46,5.29,19.43,7.78,97.91
+Bolivia,Latin America,2013,2.83,3.5,19.91,9.0,97.32
+Bolivia,Latin America,2014,1.51,4.03,19.75,6.68,99.0
+Bolivia,Latin America,2015,5.26,3.75,17.67,5.67,99.0
+Bolivia,Latin America,2016,4.02,3.32,18.96,8.99,99.0
+Bolivia,Latin America,2017,4.11,2.17,19.8,6.49,99.0
+Bolivia,Latin America,2018,1.0,1.24,19.34,7.41,99.0
+Bolivia,Latin America,2019,1.0,0.77,20.43,8.46,99.0
+Bolivia,Latin America,2020,1.18,2.96,17.86,7.39,99.0
+Bolivia,Latin America,2021,1.44,0.86,16.6,6.55,99.0
+Bolivia,Latin America,2022,1.0,0.5,17.08,4.62,99.0
+Bolivia,Latin America,2023,1.0,2.52,19.25,7.25,99.0
+Guatemala,Latin America,2000,17.43,10.3,23.7,9.83,90.01
+Guatemala,Latin America,2001,16.66,8.96,22.8,10.48,92.4
+Guatemala,Latin America,2002,16.52,10.83,23.27,9.96,90.89
+Guatemala,Latin America,2003,13.38,9.82,21.44,11.43,92.18
+Guatemala,Latin America,2004,12.88,9.51,23.94,10.12,92.37
+Guatemala,Latin America,2005,15.38,8.43,21.86,11.65,95.41
+Guatemala,Latin America,2006,14.05,8.16,22.48,10.12,93.8
+Guatemala,Latin America,2007,11.67,7.81,22.93,10.96,93.75
+Guatemala,Latin America,2008,11.54,9.25,22.64,13.61,93.37
+Guatemala,Latin America,2009,10.25,8.31,21.22,9.9,93.32
+Guatemala,Latin America,2010,11.85,7.28,19.4,9.1,92.98
+Guatemala,Latin America,2011,12.73,7.44,20.92,11.72,95.36
+Guatemala,Latin America,2012,9.17,7.71,18.8,6.4,98.19
+Guatemala,Latin America,2013,10.63,6.7,18.37,10.19,96.53
+Guatemala,Latin America,2014,10.94,7.2,19.1,7.24,98.83
+Guatemala,Latin America,2015,9.85,6.77,20.54,10.45,99.0
+Guatemala,Latin America,2016,11.34,6.47,21.97,8.45,94.66
+Guatemala,Latin America,2017,10.61,5.46,17.64,10.2,99.0
+Guatemala,Latin America,2018,8.55,5.58,22.24,8.92,97.4
+Guatemala,Latin America,2019,5.78,5.12,20.74,9.4,99.0
+Guatemala,Latin America,2020,8.37,6.41,19.52,5.88,99.0
+Guatemala,Latin America,2021,9.02,4.65,23.04,6.91,99.0
+Guatemala,Latin America,2022,7.68,4.55,16.78,8.64,99.0
+Guatemala,Latin America,2023,6.71,5.14,22.34,6.07,99.0
